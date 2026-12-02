@@ -7,7 +7,7 @@ import { CopilotChat, CopilotKit } from "@copilotkit/react-core/v2";
 
 export default function StateRenderingPage() {
   return (
-    <CopilotKit runtimeUrl="/api/copilotkit" agent="state-rendering">
+    <CopilotKit runtimeUrl="/api/copilotkit-pages" /* CHANGED: harness runtime for the page agents (doc "/api/copilotkit"; see app/api/copilotkit-pages) */ agent="state-rendering">
       <div style={{ display: "flex", height: "100vh" }}>
         <DocumentPanel />
         <div style={{ flex: 1 }}>

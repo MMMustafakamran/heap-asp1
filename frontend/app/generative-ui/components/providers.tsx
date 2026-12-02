@@ -7,7 +7,7 @@ import "@copilotkit/react-core/v2/styles.css";
 
 export function Providers({ children }: { children: React.ReactNode }) {
   return (
-    <CopilotKitProvider runtimeUrl="/api/copilotkit" generativeUI={{ ui: standardUI }}>
+    <CopilotKitProvider runtimeUrl="/api/copilotkit-pages" /* CHANGED: harness runtime for the page agents (doc "/api/copilotkit"; see app/api/copilotkit-pages) */ generativeUI={{ ui: standardUI }}>
       {children}
     </CopilotKitProvider>
   );

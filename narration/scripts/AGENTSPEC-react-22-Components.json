@@ -3,20 +3,31 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Components and surfaces page for Agent Spec on React, and I'm reporting a problem on this page."
+   "text": "Ok so this is components and surfaces for Agent Spec on React, there's a problem I want to show."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "This is my project, the page's frontend code is in here."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked for a plan comparison table, a surface should render in the chat, but nothing renders, just a text reply."
+   "text": "Ok so, let's test it."
+  },
+  {
+   "at": "action",
+   "text": "I'm asking it to compare three plans in a table."
+  },
+  {
+   "at": "sent",
+   "text": "Hmm, give it a moment."
+  },
+  {
+   "at": "result",
+   "text": "So no table renders, umm, just a plain text reply."
   },
   {
    "at": "+",
-   "text": "So yeah, kindly check this and fix it."
+   "text": "That's what I found on this page, please check it."
   }
- ],
- "page": "components"
+ ]
 }

@@ -3,40 +3,47 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the HITL Overview page for Agent Spec on React, and I'm reporting a problem on this page."
+   "text": "Ok so this is the HITL overview for Agent Spec on React, and there's a problem I want to show."
   },
   {
    "at": "evidence",
-   "text": "So this is the problem, the option buttons never show up, because with the doc's model, gpt six luna, any tool call fails on the OpenAI side."
+   "text": "So the page says the two options show up as buttons, but, uh, with the doc's model every tool call gets rejected by OpenAI."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "This is my project, the tool registration and the client tool are from the page."
   },
   {
    "at": "added",
-   "text": "This bit is mine, the page doesn't have it."
+   "text": "This chat part I added so I can type something."
   },
   {
    "at": "added#2",
-   "text": "This part too, umm, it's not on the page."
-  },
-  {
-   "at": "added#3",
-   "text": "This part wasn't on the page, I had to add it myself."
+   "text": "And the agent the tool goes into, the page never shows it, so I wrote it."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked for two good restaurant names, two option buttons should show up, but the run fails with an OpenAI 400 error, function tools aren't supported for gpt six luna."
+   "text": "Let's spin it up."
+  },
+  {
+   "at": "action",
+   "text": "Asking for two good restaurant names."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, sent."
+  },
+  {
+   "at": "result",
+   "text": "And it errors out, no option buttons, just the error banner."
   },
   {
    "at": "notepad",
-   "text": "So basically, the page says the options show as buttons, but every run fails with a 400, because the quickstart's gpt six luna model rejects function tools on chat completions, and the page doesn't even show the agent the tool goes in."
+   "text": "So basically, the doc says the options show as buttons, but on the doc's model a tool call fails every single time, and the page doesn't even show where the client tool goes."
   },
   {
    "at": "+",
-   "text": "Alright so, kindly fix this one."
+   "text": "That's the issue on this one, please have a look."
   }
- ],
- "page": "human-in-the-loop"
+ ]
 }

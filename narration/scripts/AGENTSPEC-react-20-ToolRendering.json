@@ -3,20 +3,31 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Tool Call Rendering page for Agent Spec on React, and I'm reporting a problem on this page."
+   "text": "Alright, this is tool call rendering for Agent Spec on React, and I'm reporting a problem here."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "This is my project, the renderers and the agent file are copied from the page."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked for the weather in San Francisco, the weather card should render, but the run fails with an OpenAI 400 error about function tools on gpt six luna."
+   "text": "Right, time to try it."
+  },
+  {
+   "at": "action",
+   "text": "I'm asking for the weather in San Francisco."
+  },
+  {
+   "at": "sent",
+   "text": "Let's see what comes back."
+  },
+  {
+   "at": "result",
+   "text": "And it errors out, uh, OpenAI rejects the tool call for this model, so no weather card ever shows."
   },
   {
    "at": "+",
-   "text": "So umm, this one needs fixing, please look into it."
+   "text": "So that's broken, could someone look into it?"
   }
- ],
- "page": "tool-rendering"
+ ]
 }

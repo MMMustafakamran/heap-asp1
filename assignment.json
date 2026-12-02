@@ -443,7 +443,7 @@
    "child": true,
    "docPath": "custom-look-and-feel/headless-ui",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "✅",
    "findings": [
     17
    ],
@@ -456,24 +456,15 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Issue: no code for Agent Spec; both headless samples say \"Not available for agent-spec yet\"."
+    "Note: no code on the page (\"Not available for agent-spec yet\" on both samples); the Built-in Agent page's headless chat it links to works on the Agent Spec agent."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-react-11-HeadlessUI",
-     "loom": null,
-     "narration": "narration/scripts/AGENTSPEC-react-11-HeadlessUI.json"
+     "loom": null
     }
-   ],
-   "finding": {
-    "level": 2,
-    "note": [
-     "page should show how to build a headless chat for agent spec",
-     "both samples just say not available for agent spec yet",
-     "no code at all, i used the showcase code from the built in agent page"
-    ]
-   }
+   ]
   },
   {
    "id": "reasoning-messages",

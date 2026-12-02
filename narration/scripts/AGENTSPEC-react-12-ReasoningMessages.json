@@ -3,28 +3,39 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Reasoning Messages page for Agent Spec on React, and I'm reporting a problem on this page."
+   "text": "Alright, this is the reasoning messages page for Agent Spec on React, and it's not working for me."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "Here's my project, the custom header is copied straight from the page."
   },
   {
    "at": "added",
-   "text": "Umm, this part isn't on the page, I added it myself."
+   "text": "This part I added, the page doesn't show it."
   },
   {
    "at": "added#2",
-   "text": "This piece I had to add, the page doesn't give it."
+   "text": "Same with this bit, umm, not on the page."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked a step by step question, it should show the reasoning card with the custom header, but there's no reasoning message at all, just the final answer."
+   "text": "Ok, let's run it."
+  },
+  {
+   "at": "action",
+   "text": "I'm giving it a math question and asking it to think step by step."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, it's working on it."
+  },
+  {
+   "at": "result",
+   "text": "So I get the answer, but there's no reasoning card at all, no thinking header, nothing."
   },
   {
    "at": "+",
-   "text": "That's the problem here, please have a look."
+   "text": "So yeah, that needs looking at."
   }
- ],
- "page": "reasoning-messages"
+ ]
 }

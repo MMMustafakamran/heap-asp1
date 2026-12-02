@@ -3,24 +3,35 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Governed Action Approval UI page for Agent Spec on React, and I'm reporting a problem on this page."
+   "text": "Alright, governed action approval, Agent Spec on React, and I'm reporting a problem."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "This is my project, the approval UI is from the page."
   },
   {
    "at": "added",
-   "text": "So this part wasn't in the doc, I put it in myself."
+   "text": "This part I had to add myself."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked it to send an email, the approval card should show first, but no card shows."
+   "text": "Alright, let's see it in action."
+  },
+  {
+   "at": "action",
+   "text": "Asking it to send an email."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, it's on it."
+  },
+  {
+   "at": "result",
+   "text": "And there's no approval card, umm, nothing to approve."
   },
   {
    "at": "+",
-   "text": "That's the problem on this one, kindly have a look."
+   "text": "So yeah, could you look into it?"
   }
- ],
- "page": "governed-actions"
+ ]
 }

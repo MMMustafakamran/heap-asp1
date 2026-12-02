@@ -3,28 +3,39 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Open Generative UI page for Agent Spec on React, and I'm reporting a problem on this page."
+   "text": "So this one's open generative UI, Agent Spec on React, and it doesn't work."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "This is the app, with the sandbox functions from the page."
   },
   {
    "at": "added",
-   "text": "This bit wasn't on the page, so I added it."
+   "text": "The runtime here I had to add, it's empty on the page."
   },
   {
    "at": "added#2",
-   "text": "Umm, this part isn't on the page, I added it myself."
+   "text": "And the page file, also mine."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked for a simple greeting card, a generated UI should render, but nothing renders."
+   "text": "Let's see how it goes."
+  },
+  {
+   "at": "action",
+   "text": "Asking it to build a simple greeting card."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, it's working on it."
+  },
+  {
+   "at": "result",
+   "text": "And nothing gets generated, umm, no UI at all."
   },
   {
    "at": "+",
-   "text": "That's what I found here, kindly look into it."
+   "text": "So that's another one, could you check it?"
   }
- ],
- "page": "open-generative-ui"
+ ]
 }

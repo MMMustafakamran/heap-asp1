@@ -6,7 +6,7 @@ import { useAgenticChatSuggestions } from "./suggestions";
 
 export default function AgenticChatDemo() {
   return (
-    <CopilotKit runtimeUrl="/api/copilotkit" agent="agentic_chat">
+    <CopilotKit runtimeUrl="/api/copilotkit-pages" /* CHANGED: harness runtime for the page agents (doc "/api/copilotkit"; see app/api/copilotkit-pages) */ agent="agentic_chat">
       <Chat />
     </CopilotKit>
   );

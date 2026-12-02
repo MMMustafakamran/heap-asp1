@@ -3,20 +3,31 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Markdown mode page for Agent Spec on React, and I'm reporting a problem on this page."
+   "text": "Ok so this is markdown mode, Agent Spec on React, there's an issue here."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "This is the app with the page's markdown mode setup."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked for a card with a seats slider in markdown mode, it should render inline, but I just get text back, no card."
+   "text": "Let's check it in the browser."
+  },
+  {
+   "at": "action",
+   "text": "Same kind of thing, a card with a seats slider."
+  },
+  {
+   "at": "sent",
+   "text": "Let's see."
+  },
+  {
+   "at": "result",
+   "text": "And I just get text back, umm, no card in the chat."
   },
   {
    "at": "+",
-   "text": "So this one needs some attention, kindly fix it."
+   "text": "So that's another one to look at."
   }
- ],
- "page": "components-markdown-mode"
+ ]
 }

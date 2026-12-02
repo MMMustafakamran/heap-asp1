@@ -6,7 +6,7 @@ import { AgentTrigger } from "./AgentTrigger";
 
 export default function Page() {
   return (
-    <CopilotKit runtimeUrl="/api/copilotkit" agent="programmatic_control">
+    <CopilotKit runtimeUrl="/api/copilotkit-pages" /* CHANGED: harness runtime for the page agents (doc "/api/copilotkit"; see app/api/copilotkit-pages) */ agent="programmatic_control">
       <div style={{ padding: 12 }}>
         <AgentTrigger agentId="programmatic_control" />
       </div>

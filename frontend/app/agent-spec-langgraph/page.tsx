@@ -6,7 +6,7 @@ import { CopilotKit, CopilotSidebar } from "@copilotkit/react-core/v2";
 // CHANGED: provider on agent "agentspec_langgraph" (frontend/harness/agents-c.ts -> backend/page_langgraph/app.py on :8351/langgraph/)
 export default function Page() {
   return (
-    <CopilotKit runtimeUrl="/api/copilotkit" agent="agentspec_langgraph" useSingleEndpoint={false}>
+    <CopilotKit runtimeUrl="/api/copilotkit-pages" /* CHANGED: harness runtime for the page agents (doc "/api/copilotkit"; see app/api/copilotkit-pages) */ agent="agentspec_langgraph">
     <main>
       <h1>Your App</h1>
       <CopilotSidebar />

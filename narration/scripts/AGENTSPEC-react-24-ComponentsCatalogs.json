@@ -3,20 +3,31 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Catalogs page for Agent Spec on React, and I'm reporting a problem on this page."
+   "text": "This is the catalogs page for Agent Spec on React, and I'm reporting an issue."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "Here's my project, the catalog is straight from the doc."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked for two shoes as product cards in a grid, the cards should render from my catalog, but no cards show up, only text."
+   "text": "Let's give it a shot."
+  },
+  {
+   "at": "action",
+   "text": "Asking for two shoes as product cards in a grid."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, now we wait."
+  },
+  {
+   "at": "result",
+   "text": "No cards at all, umm, just text back."
   },
   {
    "at": "+",
-   "text": "Okay, that's the problem, kindly take care of it."
+   "text": "Could you take a look at this one?"
   }
- ],
- "page": "components-catalogs"
+ ]
 }

@@ -1,9 +1,0 @@
-{
- "text": "Moving on to the demo. I asked a step by step question, it should show the reasoning card with the custom header, but there's no reasoning message at all, just the final answer.",
- "model": "s2.1-pro-free",
- "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
- "duration": 10.17,
- "file": "986a01fe6c85cae3e7b06fc1f8efbe88.mp3",
- "clip": "AGENTSPEC-react-12-ReasoningMessages",
- "at": "demo"
-}

@@ -4,17 +4,16 @@ import {
   createCopilotRuntimeHandler,
 } from "@copilotkit/runtime/v2";
 import { HttpAgent } from "@ag-ui/client";
-// CHANGED: guide pages use other agent names; registered from these group files (no doc step does it).
-import { harnessAgents as ga } from "../../../../harness/agents-a";
-import { harnessAgents as gb } from "../../../../harness/agents-b";
-import { harnessAgents as gc } from "../../../../harness/agents-c";
 
 const runtime = new CopilotRuntime({
   agents: {
     my_agent: new HttpAgent({ url: "http://localhost:8351/quickstart/" }), // CHANGED: doc http://localhost:8000/ (never 8000); the agent server mounts main.py at /quickstart
-    ...ga, ...gb, ...gc, // CHANGED: see the imports above
+    // CHANGED: the two other names pages on this runtime use (Threads Drawer: "default"; Multimodal: "my-agent").
+    // Every other page agent is on app/api/copilotkit-pages: 20+ agents on this Intelligence runtime made the
+    // chat time out joining its realtime channel (harness load: 3/3 sends failed; 3/3 replied without them).
+    default: new HttpAgent({ url: "http://localhost:8351/quickstart/" }),
+    "my-agent": new HttpAgent({ url: "http://localhost:8351/quickstart/" }),
   },
- 
   intelligence: new CopilotKitIntelligence({
     apiKey: process.env.CPK_INTELLIGENCE_API_KEY!,
   }),

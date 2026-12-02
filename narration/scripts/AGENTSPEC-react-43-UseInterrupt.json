@@ -3,32 +3,39 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Pausing the Agent for Input page for Agent Spec on React, and I'm reporting a problem on this page."
+   "text": "So this is pausing the agent for input, Agent Spec on React, and it doesn't work."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "Here's my app, the approval component is straight from the page."
   },
   {
    "at": "added",
-   "text": "This bit wasn't on the page, so I added it."
+   "text": "This mounting part I added, umm, the page doesn't show it."
   },
   {
    "at": "added#2",
-   "text": "Umm, this part isn't on the page, I added it myself."
-  },
-  {
-   "at": "added#3",
-   "text": "This piece I had to add, the page doesn't give it."
+   "text": "And this bit as well."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked it to pay Bob fifty dollars with approval, the approval card should show, but no card shows, the agent just replies."
+   "text": "Ok so, let's test it."
+  },
+  {
+   "at": "action",
+   "text": "Asking it to pay Bob fifty dollars, with my approval first."
+  },
+  {
+   "at": "sent",
+   "text": "Let's see what comes back."
+  },
+  {
+   "at": "result",
+   "text": "And no approval card ever comes up, it just replies."
   },
   {
    "at": "+",
-   "text": "So yeah, please look into this issue."
+   "text": "So, that's one more to check, thanks."
   }
- ],
- "page": "use-interrupt"
+ ]
 }

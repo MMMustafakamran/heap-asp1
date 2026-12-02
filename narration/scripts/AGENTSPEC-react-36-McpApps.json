@@ -3,24 +3,35 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the MCP Apps page for Agent Spec on React, and I'm reporting a problem on this page."
+   "text": "Ok, MCP apps page, Agent Spec on React, and I'm reporting a problem."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "Here's my project, the chat part is from the doc."
   },
   {
    "at": "added",
-   "text": "This part wasn't on the page, I had to add it myself."
+   "text": "This runtime part I added, the page's snippet is empty."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked for a flowchart with Excalidraw, the MCP app should render in the chat, but nothing renders."
+   "text": "Alright, let's fire it up."
+  },
+  {
+   "at": "action",
+   "text": "Asking for a flowchart with Excalidraw."
+  },
+  {
+   "at": "sent",
+   "text": "Uh, let's wait for it."
+  },
+  {
+   "at": "result",
+   "text": "And no app shows up in the chat, uh, just a reply."
   },
   {
    "at": "+",
-   "text": "So umm, please fix this when you can."
+   "text": "Please have a look at this."
   }
- ],
- "page": "mcp-apps"
+ ]
 }

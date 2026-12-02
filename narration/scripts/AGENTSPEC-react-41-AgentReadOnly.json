@@ -3,24 +3,35 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Agent Read-Only Context page for Agent Spec on React, and I'm reporting a problem on this page."
+   "text": "Alright, agent read only context for Agent Spec on React, and I've got a problem."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "Here's my project, it's the linked demo since this page has no code."
   },
   {
    "at": "added",
-   "text": "And this one too, I had to add it."
+   "text": "I added this part myself."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked what it knows about me from my context, it should know, but it doesn't know anything."
+   "text": "Right, time to try it."
+  },
+  {
+   "at": "action",
+   "text": "Asking what it knows about me from my context."
+  },
+  {
+   "at": "sent",
+   "text": "Alright, let's wait a bit."
+  },
+  {
+   "at": "result",
+   "text": "And it doesn't know anything about me, umm, the context never got to it."
   },
   {
    "at": "+",
-   "text": "So that's the issue, please sort it out."
+   "text": "Could you have someone look at this?"
   }
- ],
- "page": "agent-readonly"
+ ]
 }

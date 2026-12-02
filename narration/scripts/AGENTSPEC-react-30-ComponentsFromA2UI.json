@@ -3,20 +3,31 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Adopt from A2ui page for Agent Spec on React, and I'm reporting a problem on this page."
+   "text": "Alright, the adopt from A2UI page for Agent Spec on React, and it's not working."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "Here's my project, the custom components are from the doc."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked for two airports with an arrow between them, the custom components should render, but nothing shows up, just text."
+   "text": "Alright, running it now."
+  },
+  {
+   "at": "action",
+   "text": "Asking for two airports with an arrow between them."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, it's replying, I think."
+  },
+  {
+   "at": "result",
+   "text": "And nothing shows, uh, just a text reply."
   },
   {
    "at": "+",
-   "text": "Yeah so, kindly sort this page out."
+   "text": "Please take a look when you can."
   }
- ],
- "page": "components-from-a2ui"
+ ]
 }

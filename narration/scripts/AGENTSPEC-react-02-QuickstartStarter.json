@@ -3,15 +3,15 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Quickstart for Agent Spec, the start from scratch path, and I'm reporting a problem on this page."
+   "text": "Ok so this is the Agent Spec quickstart, the start from scratch path, and there's a problem here."
   },
   {
    "at": "evidence",
-   "text": "This is the problem, umm, the starter repo it tells you to clone pins really old preview versions of the CopilotKit and AG-UI packages, and when you update them to the current ones the build breaks."
+   "text": "So, umm, the starter repo it sends you to pins really old preview builds of the CopilotKit and AG-UI packages, and moving them to the current ones breaks the build."
   },
   {
    "at": "+",
-   "text": "So yeah, this is the issue, kindly fix it."
+   "text": "That's the one, could you have a look?"
   }
  ],
  "page": "quickstart-starter"

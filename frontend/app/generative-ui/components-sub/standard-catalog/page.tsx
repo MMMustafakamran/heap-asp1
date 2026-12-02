@@ -13,7 +13,7 @@ export const appUI = createGenerativeUI({
 
 export default function Page() {
   return (
-    <CopilotKitProvider runtimeUrl="/api/copilotkit" generativeUI={{ ui: appUI }}>
+    <CopilotKitProvider runtimeUrl="/api/copilotkit-pages" /* CHANGED: harness runtime for the page agents (doc "/api/copilotkit"; see app/api/copilotkit-pages) */ generativeUI={{ ui: appUI }}>
       <div style={{ height: "100vh" }}><CopilotChat /></div>
     </CopilotKitProvider>
   );

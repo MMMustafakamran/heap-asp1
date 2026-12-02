@@ -3,24 +3,35 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the State Streaming page for Agent Spec on React, and I'm reporting a problem on this page."
+   "text": "So this is state streaming, Agent Spec on React, and it's not working."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "This is the app, the page has no code for Agent Spec so it's the linked demo."
   },
   {
    "at": "added",
-   "text": "So this part wasn't in the doc, I put it in myself."
+   "text": "That file's mine, uh, not from this page."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked for a short poem, it should stream into the document, but the document stays empty."
+   "text": "Let's run the app."
+  },
+  {
+   "at": "action",
+   "text": "Asking for a short poem."
+  },
+  {
+   "at": "sent",
+   "text": "It's processing, umm, one sec."
+  },
+  {
+   "at": "result",
+   "text": "And the document pane stays empty, nothing streams in."
   },
   {
    "at": "+",
-   "text": "Okay, kindly have this page fixed."
+   "text": "So yeah, please take a look."
   }
- ],
- "page": "state-streaming"
+ ]
 }

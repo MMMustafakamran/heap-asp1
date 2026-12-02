@@ -3,20 +3,31 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Fixed Schema A2UI page for Agent Spec on React, and I'm reporting a problem on this page."
+   "text": "Ok, fixed schema A2UI for Agent Spec on React, there's a problem here."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "This is my project, the provider and runtime bits are from the page."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked for a flight from SFO to JFK, the flight card should render, but no card shows, only a text reply."
+   "text": "Let's see what happens."
+  },
+  {
+   "at": "action",
+   "text": "Asking for a flight from SFO to JFK."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, hang on."
+  },
+  {
+   "at": "result",
+   "text": "And there's no flight card, umm, only a text answer."
   },
   {
    "at": "+",
-   "text": "Okay so, this needs fixing, please take a look."
+   "text": "Could you look into this one?"
   }
- ],
- "page": "a2ui-fixed"
+ ]
 }

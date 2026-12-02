@@ -7,7 +7,7 @@ import { Suggestions } from "./suggestions-mount"; // ADDED: same
 
 export default function PrebuiltSidebarDemo() {
   return (
-    <CopilotKit runtimeUrl="/api/copilotkit" agent="prebuilt-sidebar">
+    <CopilotKit runtimeUrl="/api/copilotkit-pages" /* CHANGED: harness runtime for the page agents (doc "/api/copilotkit"; see app/api/copilotkit-pages) */ agent="prebuilt-sidebar">
       <MainContent />
       <CopilotSidebar agentId="prebuilt-sidebar" defaultOpen={true} />
       <Suggestions />

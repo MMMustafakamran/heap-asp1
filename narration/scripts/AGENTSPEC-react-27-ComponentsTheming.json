@@ -3,20 +3,31 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Theming page for Agent Spec on React, and I'm reporting a problem on this page."
+   "text": "Alright, theming page, Agent Spec on React, and I've got a problem here."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "This is my app, the theme setup is copied from the doc."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked for a themed card with a button, it should render with the theme, but nothing renders, only a plain reply."
+   "text": "So, let's try this out."
+  },
+  {
+   "at": "action",
+   "text": "Asking for a card with a title and a button."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, it's chewing on it."
+  },
+  {
+   "at": "result",
+   "text": "And no themed card, umm, just a plain reply."
   },
   {
    "at": "+",
-   "text": "So yeah, that's broken, kindly have a look."
+   "text": "So yeah, worth fixing."
   }
- ],
- "page": "components-theming"
+ ]
 }

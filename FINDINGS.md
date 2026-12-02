@@ -23,7 +23,7 @@ Adapter facts used below (`ag_ui_agentspec` 0.2.0): `AgentSpecAgent.run` hands t
 
 **#3 Any Agent Spec agent with a tool fails on the docs' model `gpt-6-luna`: OpenAI 400 on every run.**
 - **Doc:** the quickstart sets `export OPENAI_MODEL=gpt-6-luna` and `model_id=os.getenv("OPENAI_MODEL", "gpt-6-luna")`; Tool Call Rendering's `agent.py` uses `model_id="gpt-6-luna"`; HITL Overview: "Declare the same tool as a `ClientTool` in your Agent Spec config ... The two options appear as buttons in the chat."
-- **Error:** `RUN_ERROR` on every run (HITL agent 4/4, Tool Call Rendering agent 1/1, direct AG-UI calls 2026-12-02): `BadRequestError: Error code: 400 - {'error': {'message': "Function tools with reasoning_effort are not supported for gpt-6-luna in /v1/chat/completions. To use function tools, use /v1/responses or set reasoning_effort to 'none'." ...}}`. `OpenAiCompatibleConfig` goes through `/v1/chat/completions`, so no ServerTool or ClientTool can work on the docs' model; the same agent with no tool replies normally. The stream also sends `RUN_FINISHED` before `RUN_ERROR`.
+- **Error:** `RUN_ERROR` on every run (HITL agent 4/4, Tool Call Rendering agent 1/1, direct AG-UI calls 2026-12-02): `BadRequestError: Error code: 400 - {'error': {'message': "Function tools with reasoning_effort are not supported for gpt-6-luna in /v1/chat/completions. To use function tools, use /v1/responses or set reasoning_effort to 'none'." ...}}`. Same error on the WayFlow runtime (an Agent Spec agent with a `ClientTool`, run in-process). `OpenAiCompatibleConfig` goes through `/v1/chat/completions` on both runtimes, so no ServerTool or ClientTool works on the docs' model; the same agent with no tool replies normally. The stream also sends `RUN_FINISHED` before `RUN_ERROR`.
 - HITL Overview never shows the `Agent` the `ClientTool` goes into ("Add `offer_options_tool` to the `tools` list of your `Agent`"); harness: `backend/page_hitl/agent.py` (`ADDED:`, the quickstart's agent plus the tool). The QA team marked HITL Overview ✅; ours fails on every run: new.
 
 ### [Frontend Tools](https://docs.copilotkit.ai/agent-spec/frontend-tools) · [Components as Tools](https://docs.copilotkit.ai/agent-spec/generative-ui/tool-based) · [A2UI](https://docs.copilotkit.ai/agent-spec/generative-ui/a2ui) · [Dynamic Schema A2UI](https://docs.copilotkit.ai/agent-spec/generative-ui/a2ui/dynamic-schema) · [Components and surfaces](https://docs.copilotkit.ai/agent-spec/generative-ui/components) (and its 8 sub-pages) · [MCP Apps](https://docs.copilotkit.ai/agent-spec/generative-ui/mcp-apps) · [Open Generative UI](https://docs.copilotkit.ai/agent-spec/generative-ui/open-generative-ui)
@@ -32,7 +32,7 @@ Adapter facts used below (`ag_ui_agentspec` 0.2.0): `AgentSpecAgent.run` hands t
 
 **#4 Tools registered in the browser or injected by the runtime never reach the Agent Spec agent.**
 - **Doc:** Frontend Tools: "The agent can then call it like any other tool and your frontend runs it in the browser." A2UI: "it enables A2UI and it injects the A2UI tool into your agent." Components and surfaces: "Your agent must pass the run's tools and context to its model". No page gives an Agent Spec `ClientTool` for these tools (only HITL Overview says a browser tool must be one), and most carry "Not available for agent-spec yet" with the main snippet empty (Components as Tools "Pass the schema and your component to useComponent:", Dynamic Schema definitions / renderers / catalog / provider, MCP Apps "Add your MCP server to mcpApps.servers on CopilotRuntime:", Open Generative UI runtime and page).
-- **Result (expected):** the agent replies in text; no tool is called, nothing renders. The adapter never reads `RunAgentInput.tools`, and with a `ClientTool` #3 applies. Already reported by the QA team on every page here except A2UI (no team row).
+- **Result:** the agent replies in text; no tool is called, nothing renders. Observed 2026-12-02: a run to the quickstart agent with a `change_background` entry in `tools`, asked to use it or "say exactly NO TOOL", answered "NO TOOL" (the adapter never reads `RunAgentInput.tools`); with a `ClientTool`, #3 applies. Already reported by the QA team on every page here except A2UI (no team row).
 
 ### [Reasoning](https://docs.copilotkit.ai/agent-spec/generative-ui/reasoning) · [Reasoning Messages](https://docs.copilotkit.ai/agent-spec/custom-look-and-feel/reasoning-messages)
 
@@ -64,7 +64,7 @@ Adapter facts used below (`ag_ui_agentspec` 0.2.0): `AgentSpecAgent.run` hands t
 
 **#9 No code for Agent Spec, and `useAgentContext` values never reach the agent.**
 - **Doc:** "Not available for agent-spec yet"; the page prints no code.
-- **Result (expected):** the agent knows nothing from the context (the adapter never reads `RunAgentInput.context`). Already reported by the QA team.
+- **Result:** the agent knows nothing from the context. Observed 2026-12-02: a run with `context` = the user's name, asked "What is my name? If you do not know, say exactly UNKNOWN.", answered "UNKNOWN" (the adapter never reads `RunAgentInput.context`). Already reported by the QA team.
 
 ### [Pausing the Agent for Input](https://docs.copilotkit.ai/agent-spec/human-in-the-loop/useInterrupt)
 
@@ -121,13 +121,6 @@ Adapter facts used below (`ag_ui_agentspec` 0.2.0): `AgentSpecAgent.run` hands t
 **#16 The runtime step is BuiltInAgent code (wrong framework).**
 - **Doc:** `app/api/copilotkit/[[...slug]]/route.ts` with `new BuiltInAgent({ ... })` and `agents: { default: agent }`; its `@tanstack/*` imports are never installed. On the Agent Spec agent (harness), #4 applies. Already reported by the QA team (also "Module not found: Can't resolve 'maplibre-gl'").
 
-### [Headless UI](https://docs.copilotkit.ai/agent-spec/custom-look-and-feel/headless-ui)
-
-**Dev blockers**
-
-**#17 No code for Agent Spec.**
-- **Doc:** "Not available for agent-spec yet. This sample comes from the showcase's `headless-simple` demo" (both samples); the page prints no code block. Harness: the Built-in Agent page's showcase files (`ADDED:`). Already reported by the QA team ("Section Not Available").
-
 ### [Fixed Schema A2UI](https://docs.copilotkit.ai/agent-spec/generative-ui/a2ui/fixed-schema)
 
 **Dev blockers**
@@ -137,6 +130,7 @@ Adapter facts used below (`ag_ui_agentspec` 0.2.0): `AgentSpecAgent.run` hands t
 - **Result (expected):** no flight card. Already reported by the QA team ("Missing Code").
 
 ### Minor notes (other pages)
+- #17 [Headless UI](https://docs.copilotkit.ai/agent-spec/custom-look-and-feel/headless-ui): no code for Agent Spec ("Not available for agent-spec yet. This sample comes from the showcase's `headless-simple` demo", both samples). The Built-in Agent page's headless chat it links to runs on the Agent Spec agent (harness: those files, `ADDED:`). The QA team marked it ❌ ("Section Not Available").
 - #18 [LangGraph](https://docs.copilotkit.ai/agent-spec/langgraph) / [WayFlow](https://docs.copilotkit.ai/agent-spec/wayflow): `backend/app.py` reads `agent.json`, which neither page gives (harness: `backend/make_agent_json.py`, `ADDED:`, the quickstart's agent); the UI step only says "make sure your agent runs on port 8000".
 - #19 [Headless Threads](https://docs.copilotkit.ai/agent-spec/headless-threads): Next.js 16 (`cacheComponents`, the create-next-app default) reports "Next.js encountered the unstable value require('node:crypto').randomUUID() in a Client Component"; `agent` and `verifyAppSession` are used but never defined. Kept visible (no Suspense wrapper).
 - #20 [CopilotChat](https://docs.copilotkit.ai/agent-spec/prebuilt-components/chat), [CopilotSidebar](https://docs.copilotkit.ai/agent-spec/prebuilt-components/sidebar), [CopilotPopup](https://docs.copilotkit.ai/agent-spec/prebuilt-components/popup), [CSS](https://docs.copilotkit.ai/agent-spec/custom-look-and-feel/css), [Voice](https://docs.copilotkit.ai/agent-spec/voice), [Programmatic Control](https://docs.copilotkit.ai/agent-spec/programmatic-control): "Not available for agent-spec yet" and the code-example tabs are empty; the code is on the Built-in Agent page the banner links to and runs on the Agent Spec agent (Voice: that page's runtime uses `createBuiltInAgent`, swapped for the Agent Spec agent).

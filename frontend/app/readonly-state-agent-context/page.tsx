@@ -15,7 +15,7 @@ import { useReadonlyStateAgentContextSuggestions } from "./suggestions";
 export default function ReadonlyStateAgentContextDemo() {
   return (
     <CopilotKit
-      runtimeUrl="/api/copilotkit"
+      runtimeUrl="/api/copilotkit-pages" /* CHANGED: harness runtime for the page agents (doc "/api/copilotkit"; see app/api/copilotkit-pages) */
       agent="readonly-state-agent-context"
     >
       <DemoContent />

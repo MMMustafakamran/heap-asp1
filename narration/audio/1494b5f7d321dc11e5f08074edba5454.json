@@ -1,9 +1,0 @@
-{
- "text": "This is the problem, umm, the starter repo it tells you to clone pins really old preview versions of the CopilotKit and AG-UI packages, and when you update them to the current ones the build breaks.",
- "model": "s2.1-pro-free",
- "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
- "duration": 13.235,
- "file": "1494b5f7d321dc11e5f08074edba5454.mp3",
- "clip": "AGENTSPEC-react-02-QuickstartStarter",
- "at": "evidence"
-}

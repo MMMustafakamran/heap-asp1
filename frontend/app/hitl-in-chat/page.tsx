@@ -30,7 +30,7 @@ export function Page() {
 // CHANGED: the route's default export; the agent with the page's ClientTool is "hitl-in-chat" (backend/page_hitl/agent.py)
 export default function HitlRoute() {
   return (
-    <CopilotKit runtimeUrl="/api/copilotkit" agent="hitl-in-chat">
+    <CopilotKit runtimeUrl="/api/copilotkit-pages" /* CHANGED: harness runtime for the page agents (doc "/api/copilotkit"; see app/api/copilotkit-pages) */ agent="hitl-in-chat">
       <Page />
     </CopilotKit>
   );

@@ -3,20 +3,23 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Hashbrown page for Agent Spec on React, and I'm reporting a problem on this page."
+   "text": "Alright, the Hashbrown page for Agent Spec on React, and it breaks."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "This is my app, the chat slot is straight from the doc."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. It should stream a dashboard into the chat, but the page errors out, HashBrownRenderMessage is not defined."
+   "text": "Ok, let's run it."
+  },
+  {
+   "at": "result",
+   "text": "And the page errors right away, umm, the render message component it uses was never defined."
   },
   {
    "at": "+",
-   "text": "Alright, that's it, please have it looked at."
+   "text": "So yeah, that one needs a fix."
   }
- ],
- "page": "hashbrown"
+ ]
 }

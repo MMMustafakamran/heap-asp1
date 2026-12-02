@@ -27,7 +27,7 @@ export function FeaturedProducts({ products }: { products: Product[] }) {
 export default function Page() {
   return (
     <CopilotKitProvider
-      runtimeUrl="/api/copilotkit"
+      runtimeUrl="/api/copilotkit-pages" /* CHANGED: harness runtime for the page agents (doc "/api/copilotkit"; see app/api/copilotkit-pages) */
       generativeUI={{
         ui: shopUI,
         errorBoundary: {

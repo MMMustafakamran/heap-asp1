@@ -3,20 +3,31 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the WebMCP page for Agent Spec on React, and I'm reporting a problem on this page."
+   "text": "Ok, the WebMCP page for Agent Spec on React, and it's not working."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "Here's the project, the tool registration is straight from the doc."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked about my orders, the agent should call search orders, but it never does, and search orders isn't even defined on the page."
+   "text": "Let's give it a shot."
+  },
+  {
+   "at": "action",
+   "text": "Asking about my orders."
+  },
+  {
+   "at": "sent",
+   "text": "Hmm, give it a moment."
+  },
+  {
+   "at": "result",
+   "text": "And it never uses the search orders tool, it just answers on its own."
   },
   {
    "at": "+",
-   "text": "So umm, kindly check and fix this."
+   "text": "That's all for this page, please check it."
   }
- ],
- "page": "webmcp"
+ ]
 }

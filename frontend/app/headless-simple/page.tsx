@@ -11,7 +11,7 @@ import { Chat } from "./chat";
 
 export default function HeadlessSimpleDemo() {
   return (
-    <CopilotKit runtimeUrl="/api/copilotkit" agent="headless-simple">
+    <CopilotKit runtimeUrl="/api/copilotkit-pages" /* CHANGED: harness runtime for the page agents (doc "/api/copilotkit"; see app/api/copilotkit-pages) */ agent="headless-simple">
       <Chat />
     </CopilotKit>
   );

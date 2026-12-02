@@ -3,24 +3,35 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Multimodal Attachments page for Agent Spec on React, and I'm reporting a problem on this page."
+   "text": "Ok, multimodal attachments for Agent Spec on React, there's an issue on this one."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "So here's the project, the chat setup is straight from the doc."
   },
   {
    "at": "added",
-   "text": "And this one too, I had to add it."
+   "text": "This little bit wasn't on the page, I added it."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I attached an image and asked what's in it, the agent should describe it, but it answers like there's no image at all."
+   "text": "Let's see how it goes."
+  },
+  {
+   "at": "action",
+   "text": "I'm attaching a picture and asking what's in it."
+  },
+  {
+   "at": "sent",
+   "text": "It's processing, umm, one sec."
+  },
+  {
+   "at": "result",
+   "text": "Hmm, the image uploads fine, but the agent answers like it never got any image."
   },
   {
    "at": "+",
-   "text": "That's it for this one, kindly look into this issue."
+   "text": "So, umm, worth a look when you get a chance."
   }
- ],
- "page": "multimodal"
+ ]
 }

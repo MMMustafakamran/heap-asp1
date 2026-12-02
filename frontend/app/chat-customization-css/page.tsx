@@ -6,7 +6,7 @@ import "./theme.css";
 
 export default function ChatCustomizationCssDemo() {
   return (
-    <CopilotKit runtimeUrl="/api/copilotkit" agent="chat-customization-css">
+    <CopilotKit runtimeUrl="/api/copilotkit-pages" /* CHANGED: harness runtime for the page agents (doc "/api/copilotkit"; see app/api/copilotkit-pages) */ agent="chat-customization-css">
       <div className="flex justify-center items-center h-screen w-full bg-white p-6">
         <div className="chat-css-demo-scope h-full w-full max-w-4xl">
           <CopilotChat

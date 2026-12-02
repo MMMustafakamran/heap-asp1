@@ -3,28 +3,39 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Frontend Tools page for Agent Spec on React, and I'm reporting a problem on this page."
+   "text": "So this one's the frontend tools page, Agent Spec on React, and it doesn't work as described."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "This is my app, I put in the tool registration the page points to."
   },
   {
    "at": "added",
-   "text": "This bit is mine, the page doesn't have it."
+   "text": "This part's mine, umm, the page's code tab is empty."
   },
   {
    "at": "added#2",
-   "text": "This part too, umm, it's not on the page."
+   "text": "And this one too, I had to add it."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked it to change the background to a blue gradient, the background should change, but nothing changes and the agent just replies in text."
+   "text": "Ok, opening the demo."
+  },
+  {
+   "at": "action",
+   "text": "I'm asking it to make the background a blue gradient."
+  },
+  {
+   "at": "sent",
+   "text": "Alright, let's wait a bit."
+  },
+  {
+   "at": "result",
+   "text": "And the background just stays the same, the agent only answers in text."
   },
   {
    "at": "+",
-   "text": "So yeah, please take a look and fix this."
+   "text": "That's it for this page, it needs a fix."
   }
- ],
- "page": "frontend-tools"
+ ]
 }

@@ -3,20 +3,31 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Surfaces page for Agent Spec on React, and I'm reporting a problem on this page."
+   "text": "Alright, surfaces page, Agent Spec on React, and this one isn't working either."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "So this is the app with the page's surfaces code."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked for two running shoes in the featured products area, they should show up there, but nothing renders, just a text reply."
+   "text": "Alright, let's see it in action."
+  },
+  {
+   "at": "action",
+   "text": "Asking for two running shoes in the featured products area."
+  },
+  {
+   "at": "sent",
+   "text": "It's running."
+  },
+  {
+   "at": "result",
+   "text": "And nothing shows up in that area, it just replies in text."
   },
   {
    "at": "+",
-   "text": "So yeah, please have this one fixed."
+   "text": "So, uh, that one needs fixing."
   }
- ],
- "page": "components-surfaces"
+ ]
 }

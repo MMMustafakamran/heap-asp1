@@ -3,28 +3,39 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Components as Tools page for Agent Spec on React, and I'm reporting a problem on this page."
+   "text": "Ok, components as tools, Agent Spec on React, and the chart part isn't working."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "So here's the project, with the doc's schema in it."
   },
   {
    "at": "added",
-   "text": "This part wasn't on the page, I had to add it myself."
+   "text": "This useComponent bit isn't on the page, umm, the snippet's empty, so I added it."
   },
   {
    "at": "added#2",
-   "text": "This bit wasn't on the page, so I added it."
+   "text": "And the chart component, I added that too."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked for a bar chart of quarterly sales, the chart should render in the chat, but no chart shows up, only a text reply."
+   "text": "Let's run the app."
+  },
+  {
+   "at": "action",
+   "text": "Asking for a bar chart of quarterly sales."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, sent."
+  },
+  {
+   "at": "result",
+   "text": "So no chart in the chat, just a text answer."
   },
   {
    "at": "+",
-   "text": "That's what's breaking here, kindly have it fixed."
+   "text": "So yeah, please have a look at this one."
   }
- ],
- "page": "tool-based"
+ ]
 }

@@ -3,20 +3,31 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Standard catalog page for Agent Spec on React, and I'm reporting a problem on this page."
+   "text": "Ok, the standard catalog page, Agent Spec on React, there's a problem with it."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "So this is the app, the page's code is in here."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked for a plans table and a bar chart, umm, they should render from the standard catalog, but nothing shows, the agent just answers in text."
+   "text": "Ok, on to the demo."
+  },
+  {
+   "at": "action",
+   "text": "Asking for a plans table and a bar chart."
+  },
+  {
+   "at": "sent",
+   "text": "Alright, it's busy."
+  },
+  {
+   "at": "result",
+   "text": "And neither one renders, it's just a text answer."
   },
   {
    "at": "+",
-   "text": "So umm, kindly look at this one too."
+   "text": "Yeah, so that needs a look."
   }
- ],
- "page": "components-standard-catalog"
+ ]
 }

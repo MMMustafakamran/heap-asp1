@@ -8,7 +8,7 @@ import { standardUI } from "@copilotkit/react-core/v2/generative-ui";
 export default function Page() {
   return (
     <CopilotKitProvider
-      runtimeUrl="/api/copilotkit"
+      runtimeUrl="/api/copilotkit-pages" /* CHANGED: harness runtime for the page agents (doc "/api/copilotkit"; see app/api/copilotkit-pages) */
       generativeUI={{
         ui: standardUI,
         theme: {

@@ -28,7 +28,7 @@ export const PAGES = definePages([
     docPath: 'quickstart', route: '',
     ideFile: 'backend/page_quickstart/main.py', startLine: 1, endLine: 38,
     extraTabs: [
-      { filePath: 'frontend/app/api/copilotkit/[[...slug]]/route.ts', startLine: 1, endLine: 37 },
+      { filePath: 'frontend/app/api/copilotkit/[[...slug]]/route.ts', startLine: 1, endLine: 36 },
       { filePath: 'frontend/app/providers.tsx', startLine: 1, endLine: 11 },
       { filePath: 'frontend/app/layout.tsx', startLine: 1, endLine: 16 },
       { filePath: 'frontend/app/page.tsx', startLine: 1, endLine: 11 },
@@ -41,6 +41,7 @@ export const PAGES = definePages([
     id: 'quickstart-starter', name: 'Quickstart - Start from scratch', videoName: 'QuickstartStarter',
     docPath: 'quickstart', route: '',
     ideFile: 'backend/page_quickstart/main.py', startLine: 1, endLine: 38,
+    prompt: '',
     docOnly: true, docOnlyAction: true,
   },
   ...PAGES_A,

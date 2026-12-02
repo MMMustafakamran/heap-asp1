@@ -1,0 +1,9 @@
+{
+ "text": "And it errors out, uh, OpenAI rejects the tool call for this model, so no weather card ever shows.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.709,
+ "file": "e958f9093c7b50bcf09074aee33449e7.mp3",
+ "clip": "AGENTSPEC-react-20-ToolRendering",
+ "at": "result"
+}

@@ -1,0 +1,9 @@
+{
+ "text": "So basically, the doc says the options show as buttons, but on the doc's model a tool call fails every single time, and the page doesn't even show where the client tool goes.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 12.121,
+ "file": "1bb5f77f07842366c0e13a970e3a0ed2.mp3",
+ "clip": "AGENTSPEC-react-42-HumanInTheLoop",
+ "at": "notepad"
+}

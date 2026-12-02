@@ -1,0 +1,9 @@
+{
+ "text": "So the page says the two options show up as buttons, but, uh, with the doc's model every tool call gets rejected by OpenAI.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.892,
+ "file": "1d55baf51801353c135ba49c53f8e207.mp3",
+ "clip": "AGENTSPEC-react-42-HumanInTheLoop",
+ "at": "evidence"
+}

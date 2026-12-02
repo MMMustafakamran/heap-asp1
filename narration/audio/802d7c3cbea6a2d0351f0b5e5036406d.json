@@ -1,0 +1,9 @@
+{
+ "text": "It's processing, umm, one sec.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 4.226,
+ "file": "802d7c3cbea6a2d0351f0b5e5036406d.mp3",
+ "clip": "AGENTSPEC-react-14-Multimodal",
+ "at": "sent"
+}

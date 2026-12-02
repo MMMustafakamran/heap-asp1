@@ -1,0 +1,9 @@
+{
+ "text": "And nothing shows up in the state view, umm, it's just a chat reply.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.016,
+ "file": "b47e6b5dd227e74c9eefdebbe25316cd.mp3",
+ "clip": "AGENTSPEC-react-38-SharedState",
+ "at": "result"
+}

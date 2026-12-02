@@ -1,0 +1,9 @@
+{
+ "text": "And nothing gets generated, umm, no UI at all.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 4.69,
+ "file": "16d69d2e6b7243e29896d2cec1a1c5db.mp3",
+ "clip": "AGENTSPEC-react-37-OpenGenerativeUI",
+ "at": "result"
+}

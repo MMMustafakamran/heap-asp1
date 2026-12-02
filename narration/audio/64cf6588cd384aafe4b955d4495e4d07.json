@@ -1,0 +1,9 @@
+{
+ "text": "This is the app, the page has no code for Agent Spec so it's the linked demo.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.851,
+ "file": "64cf6588cd384aafe4b955d4495e4d07.mp3",
+ "clip": "AGENTSPEC-react-40-StateStreaming",
+ "at": "ide"
+}

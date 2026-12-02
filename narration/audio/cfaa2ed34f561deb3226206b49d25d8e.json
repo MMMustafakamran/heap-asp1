@@ -1,0 +1,9 @@
+{
+ "text": "So, umm, the starter repo it sends you to pins really old preview builds of the CopilotKit and AG-UI packages, and moving them to the current ones breaks the build.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 11.749,
+ "file": "cfaa2ed34f561deb3226206b49d25d8e.mp3",
+ "clip": "AGENTSPEC-react-02-QuickstartStarter",
+ "at": "evidence"
+}

@@ -1,0 +1,9 @@
+{
+ "text": "Asking it to build a simple greeting card.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 3.111,
+ "file": "046f1a3aef5481c73c82e75c1e0462de.mp3",
+ "clip": "AGENTSPEC-react-37-OpenGenerativeUI",
+ "at": "action"
+}

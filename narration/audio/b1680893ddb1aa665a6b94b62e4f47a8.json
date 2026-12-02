@@ -1,0 +1,9 @@
+{
+ "text": "And I just get text back, umm, no card in the chat.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 4.69,
+ "file": "b1680893ddb1aa665a6b94b62e4f47a8.mp3",
+ "clip": "AGENTSPEC-react-29-ComponentsMarkdownMode",
+ "at": "result"
+}

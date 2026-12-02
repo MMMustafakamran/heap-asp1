@@ -9,6 +9,7 @@ const at = (url: string) => new HttpAgent({ url });
 
 export const harnessAgents: Record<string, HttpAgent> = {
   default: at(QUICKSTART), // generative-ui/components and components/* (the provider names no agent)
+  my_agent: at(QUICKSTART), // CHANGED: the components pages' code asks for "my_agent" (useAgent / CopilotChat agentId); their provider uses this page runtime
   "gen-ui-tool-based": at(QUICKSTART), // generative-ui/tool-based
   "state-rendering": at(QUICKSTART), // generative-ui/state-rendering
 };

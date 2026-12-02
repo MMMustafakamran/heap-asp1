@@ -1,0 +1,22 @@
+{
+ "clip": "AGENTSPEC-react-30-ComponentsFromA2UI",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Ok so this is the Adopt from A2ui page for Agent Spec on React, and I'm reporting a problem on this page."
+  },
+  {
+   "at": "ide",
+   "text": "This is my project, I've implemented the exact code from the doc."
+  },
+  {
+   "at": "demo",
+   "text": "Moving on to the demo. I asked for two airports with an arrow between them, the custom components should render, but nothing shows up, just text."
+  },
+  {
+   "at": "+",
+   "text": "Yeah so, kindly sort this page out."
+  }
+ ],
+ "page": "components-from-a2ui"
+}

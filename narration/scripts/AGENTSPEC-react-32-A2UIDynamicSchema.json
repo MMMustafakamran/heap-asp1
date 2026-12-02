@@ -1,0 +1,30 @@
+{
+ "clip": "AGENTSPEC-react-32-A2UIDynamicSchema",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Ok so this is the Dynamic Schema A2UI page for Agent Spec on React, and I'm reporting a problem on this page."
+  },
+  {
+   "at": "ide",
+   "text": "This is my project, I've implemented the exact code from the doc."
+  },
+  {
+   "at": "added",
+   "text": "And this one too, I had to add it."
+  },
+  {
+   "at": "added#2",
+   "text": "This bit is mine, the page doesn't have it."
+  },
+  {
+   "at": "demo",
+   "text": "Moving on to the demo. I asked for my sales dashboard, the dashboard should render, but nothing renders, just text."
+  },
+  {
+   "at": "+",
+   "text": "So uh, kindly have a look at this."
+  }
+ ],
+ "page": "a2ui-dynamic"
+}

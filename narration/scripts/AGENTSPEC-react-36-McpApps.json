@@ -1,0 +1,26 @@
+{
+ "clip": "AGENTSPEC-react-36-McpApps",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Ok so this is the MCP Apps page for Agent Spec on React, and I'm reporting a problem on this page."
+  },
+  {
+   "at": "ide",
+   "text": "This is my project, I've implemented the exact code from the doc."
+  },
+  {
+   "at": "added",
+   "text": "This part wasn't on the page, I had to add it myself."
+  },
+  {
+   "at": "demo",
+   "text": "Moving on to the demo. I asked for a flowchart with Excalidraw, the MCP app should render in the chat, but nothing renders."
+  },
+  {
+   "at": "+",
+   "text": "So umm, please fix this when you can."
+  }
+ ],
+ "page": "mcp-apps"
+}

@@ -1,0 +1,18 @@
+{
+ "clip": "AGENTSPEC-react-02-QuickstartStarter",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Ok so this is the Quickstart for Agent Spec, the start from scratch path, and I'm reporting a problem on this page."
+  },
+  {
+   "at": "evidence",
+   "text": "This is the problem, umm, the starter repo it tells you to clone pins really old preview versions of the CopilotKit and AG-UI packages, and when you update them to the current ones the build breaks."
+  },
+  {
+   "at": "+",
+   "text": "So yeah, this is the issue, kindly fix it."
+  }
+ ],
+ "page": "quickstart-starter"
+}

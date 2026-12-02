@@ -1,0 +1,22 @@
+{
+ "clip": "AGENTSPEC-react-24-ComponentsCatalogs",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Ok so this is the Catalogs page for Agent Spec on React, and I'm reporting a problem on this page."
+  },
+  {
+   "at": "ide",
+   "text": "This is my project, I've implemented the exact code from the doc."
+  },
+  {
+   "at": "demo",
+   "text": "Moving on to the demo. I asked for two shoes as product cards in a grid, the cards should render from my catalog, but no cards show up, only text."
+  },
+  {
+   "at": "+",
+   "text": "Okay, that's the problem, kindly take care of it."
+  }
+ ],
+ "page": "components-catalogs"
+}

@@ -1,0 +1,34 @@
+{
+ "clip": "AGENTSPEC-react-43-UseInterrupt",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Ok so this is the Pausing the Agent for Input page for Agent Spec on React, and I'm reporting a problem on this page."
+  },
+  {
+   "at": "ide",
+   "text": "This is my project, I've implemented the exact code from the doc."
+  },
+  {
+   "at": "added",
+   "text": "This bit wasn't on the page, so I added it."
+  },
+  {
+   "at": "added#2",
+   "text": "Umm, this part isn't on the page, I added it myself."
+  },
+  {
+   "at": "added#3",
+   "text": "This piece I had to add, the page doesn't give it."
+  },
+  {
+   "at": "demo",
+   "text": "Moving on to the demo. I asked it to pay Bob fifty dollars with approval, the approval card should show, but no card shows, the agent just replies."
+  },
+  {
+   "at": "+",
+   "text": "So yeah, please look into this issue."
+  }
+ ],
+ "page": "use-interrupt"
+}

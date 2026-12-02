@@ -1,0 +1,22 @@
+{
+ "clip": "AGENTSPEC-react-33-A2UIFixedSchema",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Ok so this is the Fixed Schema A2UI page for Agent Spec on React, and I'm reporting a problem on this page."
+  },
+  {
+   "at": "ide",
+   "text": "This is my project, I've implemented the exact code from the doc."
+  },
+  {
+   "at": "demo",
+   "text": "Moving on to the demo. I asked for a flight from SFO to JFK, the flight card should render, but no card shows, only a text reply."
+  },
+  {
+   "at": "+",
+   "text": "Okay so, this needs fixing, please take a look."
+  }
+ ],
+ "page": "a2ui-fixed"
+}

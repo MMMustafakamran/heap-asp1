@@ -735,13 +735,14 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Issue: every run fails with OpenAI 400 (function tools with reasoning_effort not supported for gpt-6-luna); get_weather returns a plain string the card parses as JSON."
+    "Issue: get_weather returns a plain string but the card parses JSON, so every field shows --.",
+    "Note: the doc's model gpt-6-luna rejects tool calls (400); recorded with gpt-4o-mini."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-react-20-ToolRendering",
-     "loom": "https://www.loom.com/share/3f9eace1fd2e494c960ef7337b3749e7",
+     "loom": "https://www.loom.com/share/b04bfce161854ff19d59d8b6616b3951",
      "narration": "narration/scripts/AGENTSPEC-react-20-ToolRendering.json",
      "filmed": "2026-12-03"
     }
@@ -749,9 +750,9 @@
    "finding": {
     "level": 2,
     "note": [
-     "page says ask for the weather and the weathercard renders",
-     "run fails with openai 400, function tools with reasoning effort not supported for gpt 6 luna",
-     "and get_weather returns a plain string but the card parses json"
+     "page says ask for the weather and the weathercard renders with the temperature from the result",
+     "the card shows up but every field is just dashes",
+     "get_weather returns a plain string and the card parses it as json"
     ]
    }
   },
@@ -1636,7 +1637,7 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-42-HumanInTheLoop",
-     "loom": "https://www.loom.com/share/4cd03e28434d4cfa9adde64d728d6ba8",
+     "loom": "https://www.loom.com/share/4a5ca07bdb154a9ebb9738a8166b864e",
      "filmed": "2026-12-03"
     }
    ]

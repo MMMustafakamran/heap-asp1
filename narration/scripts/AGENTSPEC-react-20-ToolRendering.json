@@ -23,11 +23,11 @@
   },
   {
    "at": "result",
-   "text": "And it errors out, uh, OpenAI rejects the tool call for this model, so no weather card ever shows."
+   "text": "Ok, the card shows up, but uh, every field is just dashes."
   },
   {
    "at": "+",
-   "text": "So that's broken, could someone look into it?"
+   "text": "It never gets the real weather data, please take a look."
   }
  ],
  "page": "tool-rendering"

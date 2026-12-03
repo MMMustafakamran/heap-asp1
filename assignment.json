@@ -209,10 +209,8 @@
    "child": true,
    "docPath": "prebuilt-components/chat",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [
-    20
-   ],
+   "status": "❌",
+   "findings": [],
    "block": null,
    "review": {
     "verdict": null,
@@ -222,16 +220,9 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Note: now in the sidebar; the code example sits behind \"Not available for agent-spec yet\" (on the Built-in Agent page it links to); works with the Agent Spec agent."
+    "Section Not Available: the page only shows \"Not available for agent-spec yet\", no code."
    ],
-   "links": [
-    {
-     "text": null,
-     "clip": "AGENTSPEC-react-03-PrebuiltChat",
-     "loom": "https://www.loom.com/share/c5204a75eddd4db78f79fbd2c5365595",
-     "filmed": "2026-12-03"
-    }
-   ]
+   "links": []
   },
   {
    "id": "prebuilt-sidebar",
@@ -241,10 +232,8 @@
    "child": true,
    "docPath": "prebuilt-components/sidebar",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [
-    20
-   ],
+   "status": "❌",
+   "findings": [],
    "block": null,
    "review": {
     "verdict": null,
@@ -254,16 +243,9 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Note: now in the sidebar; the code example sits behind \"Not available for agent-spec yet\" (on the Built-in Agent page it links to); works with the Agent Spec agent."
+    "Section Not Available: the page only shows \"Not available for agent-spec yet\", no code."
    ],
-   "links": [
-    {
-     "text": null,
-     "clip": "AGENTSPEC-react-04-PrebuiltSidebar",
-     "loom": "https://www.loom.com/share/955d6bbe4188482db402847c77f41491",
-     "filmed": "2026-12-03"
-    }
-   ]
+   "links": []
   },
   {
    "id": "prebuilt-popup",
@@ -273,10 +255,8 @@
    "child": true,
    "docPath": "prebuilt-components/popup",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [
-    20
-   ],
+   "status": "❌",
+   "findings": [],
    "block": null,
    "review": {
     "verdict": null,
@@ -286,16 +266,9 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Note: now in the sidebar; the code example sits behind \"Not available for agent-spec yet\" (on the Built-in Agent page it links to); works with the Agent Spec agent."
+    "Section Not Available: the page only shows \"Not available for agent-spec yet\", no code."
    ],
-   "links": [
-    {
-     "text": null,
-     "clip": "AGENTSPEC-react-05-PrebuiltPopup",
-     "loom": "https://www.loom.com/share/4d8787f5447e4fe6971d61836cb4d0da",
-     "filmed": "2026-12-03"
-    }
-   ]
+   "links": []
   },
   {
    "id": "chat-controls",
@@ -328,10 +301,8 @@
    "child": true,
    "docPath": "programmatic-control",
    "reachable": "in-content",
-   "status": "✅",
-   "findings": [
-    20
-   ],
+   "status": "N/A",
+   "findings": [],
    "block": null,
    "review": {
     "verdict": null,
@@ -341,16 +312,9 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Note: in-content page (linked from Headless UI and Shared State); the page never shows where AgentTrigger mounts."
+    "Note: the page only shows \"Not available for agent-spec yet\", no code."
    ],
-   "links": [
-    {
-     "text": null,
-     "clip": "AGENTSPEC-react-07-ProgrammaticControl",
-     "loom": "https://www.loom.com/share/30212593c33c4ed88cb705bec55771df",
-     "filmed": "2026-12-03"
-    }
-   ]
+   "links": []
   },
   {
    "id": "css",
@@ -446,10 +410,8 @@
    "child": true,
    "docPath": "custom-look-and-feel/headless-ui",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [
-    17
-   ],
+   "status": "❌",
+   "findings": [],
    "block": null,
    "review": {
     "verdict": null,
@@ -459,16 +421,9 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Note: no code on the page (\"Not available for agent-spec yet\" on both samples); the Built-in Agent page's headless chat it links to works on the Agent Spec agent."
+    "Section Not Available: the page only shows \"Not available for agent-spec yet\", no code."
    ],
-   "links": [
-    {
-     "text": null,
-     "clip": "AGENTSPEC-react-11-HeadlessUI",
-     "loom": "https://www.loom.com/share/12da33a2c08e4c8bab0c96b63999c5cf",
-     "filmed": "2026-12-03"
-    }
-   ]
+   "links": []
   },
   {
    "id": "reasoning-messages",
@@ -601,11 +556,8 @@
    "child": true,
    "docPath": "voice",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [
-    20,
-    24
-   ],
+   "status": "❌",
+   "findings": [],
    "block": null,
    "review": {
     "verdict": null,
@@ -615,16 +567,9 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Note: the page prints no code (\"Not available for agent-spec yet\"); the Built-in Agent page's code works with the Agent Spec agent once its agent is swapped."
+    "Section Not Available: the page only shows \"Not available for agent-spec yet\", no code."
    ],
-   "links": [
-    {
-     "text": null,
-     "clip": "AGENTSPEC-react-15-Voice",
-     "loom": "https://www.loom.com/share/09c535288d77438d8b602688e37706a6",
-     "filmed": "2026-12-03"
-    }
-   ]
+   "links": []
   },
   {
    "id": "prebuilt-components-copilot-threads-drawer",

@@ -17,6 +17,7 @@ import {
   runGenuiFindingAction,
   runHeadlessThreadsAction,
   runKeyboardSendAction,
+  runOfferOptionsAction,
   runOpenGenUiAction,
   runPromptOrError,
   runRenderingInAppAction,
@@ -29,7 +30,7 @@ import {
 export const ACTION_MAP: Record<string, PageActionHandler> = {
   voice: runVoiceMicAction, // spoken through the fake mic (fakeMicWav)
   // Level-1 finding pages (full clip: doc evidence + Notepad)
-  'human-in-the-loop': runStandardWithFinding, // team ✅, ours: OpenAI 400 on every run (FINDINGS #3)
+  'human-in-the-loop': runOfferOptionsAction, // sends, clicks the first offerOptions button (agent on gpt-4o-mini, FINDINGS #3)
   a2ui: runA2uiDynamicFindingAction, // no team row; render_a2ui never reaches the agent (#5)
   // Level-2 (team ❌) pages: the clip ends after the demo; a finding wrapper is harmless there.
   'quickstart-starter': runDocOnlyFindingAction, // doc read + highlight (docOnlyAction)
@@ -37,7 +38,7 @@ export const ACTION_MAP: Record<string, PageActionHandler> = {
   components: runGenuiAction,
   'a2ui-dynamic': runA2uiDynamicFindingAction,
   'a2ui-fixed': runPromptOrError,
-  'tool-rendering': runPromptOrError, // stops at the run-error banner (gpt-6-luna 400)
+  'tool-rendering': runPromptOrError, // agent on gpt-4o-mini (FINDINGS #3); stops at a run-error banner if one shows
   'rendering-in-app': runRenderingInAppAction, // harness route with agent="my_agent"
   'headless-threads': runHeadlessThreadsAction,
   hashbrown: runKeyboardSendAction,

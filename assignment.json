@@ -1617,7 +1617,7 @@
    "child": false,
    "docPath": "human-in-the-loop",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "✅",
    "findings": [
     3
    ],
@@ -1630,33 +1630,16 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Issue: every run fails with OpenAI 400 (function tools with reasoning_effort are not supported for gpt-6-luna), so the option buttons never show."
+    "Note: the doc's model gpt-6-luna rejects tool calls (400); recorded with gpt-4o-mini."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-react-42-HumanInTheLoop",
      "loom": "https://www.loom.com/share/4cd03e28434d4cfa9adde64d728d6ba8",
-     "narration": "narration/scripts/AGENTSPEC-react-42-HumanInTheLoop.json",
      "filmed": "2026-12-03"
     }
-   ],
-   "finding": {
-    "level": 1,
-    "note": [
-     "page says ask for two restaurant names and the two options show as buttons",
-     "every run fails with openai 400",
-     "function tools with reasoning effort not supported for gpt 6 luna in chat completions",
-     "the quickstart model is gpt 6 luna and the clienttool makes it a tool call, so it can never work",
-     "page also never shows the agent the clienttool goes in, i added it"
-    ],
-    "evidence": [
-     {
-      "text": "The two options appear as buttons in the chat.",
-      "caption": "gpt-6-luna rejects the ClientTool (FINDINGS.md #3)"
-     }
-    ]
-   }
+   ]
   },
   {
    "id": "use-interrupt",

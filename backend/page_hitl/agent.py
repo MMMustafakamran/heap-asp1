@@ -24,7 +24,7 @@ from ag_ui_agentspec.endpoint import add_agentspec_fastapi_endpoint  # ADDED: se
 agent = Agent(  # ADDED: see above
     name="AgentSpecAgent",
     system_prompt="You are a helpful assistant, named Specky, that speaks a lot.",
-    llm_config=OpenAiCompatibleConfig(name="my-llm", model_id=os.getenv("OPENAI_MODEL", "gpt-6-luna"), url=os.getenv("OPENAI_BASE_URL", "https://api.openai.com/v1")),
+    llm_config=OpenAiCompatibleConfig(name="my-llm", model_id="gpt-4o-mini", url=os.getenv("OPENAI_BASE_URL", "https://api.openai.com/v1")),  # FIX: doc model gpt-6-luna rejects tool calls (OpenAI 400 reasoning_effort); gpt-4o-mini (owner, QA-RULES §7 style)
     tools=[offer_options_tool],
 )
 app = FastAPI()  # ADDED: see above

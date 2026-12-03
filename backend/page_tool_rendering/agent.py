@@ -1,6 +1,6 @@
 # Doc: Tool Call Rendering, "Give your Agent Spec agent a tool to call", agent.py (verbatim).
 # CHANGED: backend/main.py mounts this `app` at /tool-rendering on :8351 (the doc's port 8000 is never used);
-# model_id stays the doc's own value.
+# FIX: model_id is gpt-4o-mini, not the doc's gpt-6-luna (see the model line).
 # Create the agent
 from pyagentspec.agent import Agent
 from pyagentspec.llms import OpenAiCompatibleConfig
@@ -10,7 +10,7 @@ from pyagentspec.serialization import AgentSpecSerializer
 
 llm = OpenAiCompatibleConfig(
     name="my_llm",
-    model_id="gpt-6-luna",
+    model_id="gpt-4o-mini",  # FIX: doc model gpt-6-luna rejects tool calls (OpenAI 400 reasoning_effort); gpt-4o-mini (owner, QA-RULES §7 style)
     url="https://api.openai.com/v1",
 )
 weather_tool = ServerTool( # ServerTool are backend tools in Agent Spec

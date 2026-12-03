@@ -392,6 +392,43 @@ const promptOrError: PageActionHandler = async (page, config, root, ctx) => {
   await sleep(2500);
 };
 
+/**
+ * HITL Overview: the run pauses on the page's two option buttons (`offerOptions` render: a div with
+ * two plain buttons labelled by the model), so no text reply comes first. Send, wait for the pair
+ * (or the run-error banner), click the first option, then let the agent's follow-up reply land.
+ */
+export const runOfferOptionsAction: PageActionHandler = async (page, config, root, ctx) => {
+  const input = page.locator('textarea').first();
+  if (!(await input.isVisible().catch(() => false))) {
+    await runStandardAction(page, config, root, ctx);
+    return;
+  }
+  const msgCount = await sendPrompt(page, config.prompt, { timeoutMs: 15000 });
+  const option = page.locator('div:has(> button:nth-child(2):last-child) > button:first-child:not(:has(svg))').last();
+  const outcome = await Promise.race([
+    errorBanner(page).waitFor({ state: 'visible', timeout: 120000 }).then(() => 'error' as const),
+    option.waitFor({ state: 'visible', timeout: 120000 }).then(() => 'buttons' as const),
+  ]).catch(() => 'none' as const);
+  if (outcome === 'error') {
+    mark('error');
+    await showErrorBanner(page);
+    void checkpoint('error', 'run error details visible', bannerText(page));
+    ctx.fail('The run failed with an error banner (see the details shown in the clip).');
+    return;
+  }
+  if (outcome === 'none') {
+    ctx.fail('No option buttons rendered.');
+    return;
+  }
+  void checkpoint('options', 'offerOptions buttons rendered', async () => (await option.textContent().catch(() => null)) || null);
+  await sleep(2500);
+  await glideTo(page, option, 1200);
+  await glideClick(page, option);
+  await waitForAgentResponseCompletion(page, 2500, msgCount).catch(() => {});
+  void checkpoint('reply', 'agent reply after the choice', lastReply(page));
+  await sleep(4000);
+};
+
 /** The prompt take (stopping at an error banner), then the finding in Notepad. */
 export const runStandardWithFinding: PageActionHandler = withFinding(promptOrError);
 /** Same take without the finding tail, for ✅ pages (AUTORECORDER.md §3). */

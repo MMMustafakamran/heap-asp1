@@ -424,6 +424,9 @@ export const runOfferOptionsAction: PageActionHandler = async (page, config, roo
   await sleep(2500);
   await glideTo(page, option, 1200);
   await glideClick(page, option);
+  // The reply re-renders under the cursor, which then rests on the message's Inspector icon and
+  // opens its menu over the reply; park the cursor on the input instead (presentation only).
+  await glideTo(page, input, 800).catch(() => {});
   await waitForAgentResponseCompletion(page, 2500, msgCount).catch(() => {});
   void checkpoint('reply', 'agent reply after the choice', lastReply(page));
   await sleep(4000);

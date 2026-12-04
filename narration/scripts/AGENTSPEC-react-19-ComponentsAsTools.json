@@ -1,42 +1,30 @@
 {
  "clip": "AGENTSPEC-react-19-ComponentsAsTools",
+ "page": "tool-based",
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, components as tools, Agent Spec on React, and the chart part isn't working."
+   "text": "Ok, Components as Tools page for Agent Spec on React, and I'm reporting an issue here."
   },
   {
-   "at": "ide",
-   "text": "So here's the project, with the doc's schema in it."
+   "at": "evidence",
+   "text": "First thing, the banner says this code isn't there for Agent Spec yet."
   },
   {
-   "at": "added",
-   "text": "This useComponent bit isn't on the page, umm, the snippet's empty, so I added it."
+   "at": "evidence#2",
+   "text": "It only talks about the built-in agent, uh, nothing about an Agent Spec agent."
   },
   {
-   "at": "added#2",
-   "text": "And the chart component, I added that too."
-  },
-  {
-   "at": "demo",
-   "text": "Let's run the app."
-  },
-  {
-   "at": "action",
-   "text": "Asking for a bar chart of quarterly sales."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, sent."
-  },
-  {
-   "at": "result",
-   "text": "So no chart in the chat, just a text answer."
+   "at": "evidence#3",
+   "text": "And the main step, passing the schema and the component to use component, is just empty."
   },
   {
    "at": "+",
-   "text": "So yeah, please have a look at this one."
+   "text": "So the key piece is missing, and the page can't work as it's written."
+  },
+  {
+   "at": "+",
+   "text": "So yeah, that needs looking at."
   }
- ],
- "page": "tool-based"
+ ]
 }

@@ -1,38 +1,30 @@
 {
  "clip": "AGENTSPEC-react-38-SharedState",
+ "page": "shared-state",
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, the shared state page for Agent Spec on React, there's an issue with it."
+   "text": "Ok, I'm on the Shared State page for Agent Spec on React, umm, reporting a problem."
   },
   {
-   "at": "ide",
-   "text": "Here's my project, the page only gives a fragment so the rest is from the linked page."
+   "at": "evidence",
+   "text": "Up top the banner says this code isn't available for Agent Spec."
   },
   {
-   "at": "added",
-   "text": "This is the part I added myself."
+   "at": "evidence#2",
+   "text": "And the note here says Agent Spec has no shared state sync, so these patterns don't apply."
   },
   {
-   "at": "demo",
-   "text": "Ok, opening the demo."
-  },
-  {
-   "at": "action",
-   "text": "I'm telling it my preferences."
-  },
-  {
-   "at": "sent",
-   "text": "Waiting on the reply."
-  },
-  {
-   "at": "result",
-   "text": "And nothing shows up in the state view, umm, it's just a chat reply."
+   "at": "evidence#3",
+   "text": "The reading state part just describes it, there's no code under it."
   },
   {
    "at": "+",
-   "text": "That needs looking at, thanks."
+   "text": "So there's only one small fragment and no agent side, the page can't work as written."
+  },
+  {
+   "at": "+",
+   "text": "Could someone take a look at this?"
   }
- ],
- "page": "shared-state"
+ ]
 }

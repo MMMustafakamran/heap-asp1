@@ -6,6 +6,7 @@
 export const PAGES_C = [
   {
     id: 'shared-state', name: 'Shared State - read and write', videoName: 'SharedState',
+    shape: 'doc' as const, // AUTORECORDER §2b shape A (owner 2026-12-03): doc + evidence only, no IDE, no demo
     docPath: 'shared-state', route: 'shared-state-read-write',
     ideFile: 'frontend/app/shared-state-read-write/page.tsx', startLine: 40, endLine: 81,
     extraTabs: [{ filePath: 'backend/page_quickstart/main.py', startLine: 1, endLine: 38 }],
@@ -47,6 +48,7 @@ export const PAGES_C = [
   },
   {
     id: 'use-interrupt', name: 'Human in the Loop - useInterrupt', videoName: 'UseInterrupt',
+    shape: 'doc' as const, // AUTORECORDER §2b shape A (owner 2026-12-03): doc + evidence only, no IDE, no demo
     docPath: 'human-in-the-loop/useInterrupt', route: 'use-interrupt',
     ideFile: 'frontend/app/use-interrupt/page.tsx', startLine: 1, endLine: 29,
     extraTabs: [{ filePath: 'backend/page_quickstart/main.py', startLine: 1, endLine: 38 }],
@@ -61,6 +63,7 @@ export const PAGES_C = [
   },
   {
     id: 'governed-actions', name: 'Human in the Loop - Governed Actions', videoName: 'GovernedActions',
+    shape: 'doc' as const, // AUTORECORDER §2b shape A (owner 2026-12-03): doc + evidence only, no IDE, no demo
     docPath: 'human-in-the-loop/governed-actions', route: 'human-in-the-loop/governed-actions',
     ideFile: 'frontend/app/human-in-the-loop/governed-actions/governed.tsx', startLine: 127, endLine: 172,
     extraTabs: [

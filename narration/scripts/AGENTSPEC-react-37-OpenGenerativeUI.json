@@ -1,42 +1,30 @@
 {
  "clip": "AGENTSPEC-react-37-OpenGenerativeUI",
+ "page": "open-generative-ui",
  "segments": [
   {
    "at": "doc",
-   "text": "So this one's open generative UI, Agent Spec on React, and it doesn't work."
+   "text": "So this one's the Open Generative UI page, Agent Spec on React, and there's a problem."
   },
   {
-   "at": "ide",
-   "text": "This is the app, with the sandbox functions from the page."
+   "at": "evidence",
+   "text": "The banner says the code here isn't there for Agent Spec yet."
   },
   {
-   "at": "added",
-   "text": "The runtime here I had to add, it's empty on the page."
+   "at": "evidence#2",
+   "text": "The runtime step, uh, it says to set it up and then there's no code."
   },
   {
-   "at": "added#2",
-   "text": "And the page file, also mine."
-  },
-  {
-   "at": "demo",
-   "text": "Let's see how it goes."
-  },
-  {
-   "at": "action",
-   "text": "Asking it to build a simple greeting card."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, it's working on it."
-  },
-  {
-   "at": "result",
-   "text": "And nothing gets generated, umm, no UI at all."
+   "at": "evidence#3",
+   "text": "And the page part with the chat is empty as well."
   },
   {
    "at": "+",
-   "text": "So that's another one, could you check it?"
+   "text": "So both main samples are missing, and nothing on the page would actually run."
+  },
+  {
+   "at": "+",
+   "text": "That's it for this page, it needs a fix."
   }
- ],
- "page": "open-generative-ui"
+ ]
 }

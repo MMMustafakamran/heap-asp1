@@ -1,38 +1,30 @@
 {
  "clip": "AGENTSPEC-react-34-JsonRender",
+ "page": "json-render",
  "segments": [
   {
    "at": "doc",
-   "text": "So this is the JSON render page, Agent Spec on React, and it's not working."
+   "text": "Alright, JSON Render page for Agent Spec on React, and I've got an issue to report here."
   },
   {
-   "at": "ide",
-   "text": "Here's the project, the renderer and chat slot are from the page."
+   "at": "evidence",
+   "text": "First, the banner, the code isn't available for Agent Spec yet."
   },
   {
-   "at": "added",
-   "text": "The catalog and registry I had to add, the page never prints them."
+   "at": "evidence#2",
+   "text": "It says copy catalog dot ts and registry dot tsx, umm, but neither file is on the page."
   },
   {
-   "at": "demo",
-   "text": "Right, let's run this one."
-  },
-  {
-   "at": "action",
-   "text": "Asking it for a sales dashboard."
-  },
-  {
-   "at": "sent",
-   "text": "It's thinking it over."
-  },
-  {
-   "at": "result",
-   "text": "And no dashboard, it just writes plain text."
+   "at": "evidence#3",
+   "text": "And the backend part is only an example of the output, there's no agent that makes it."
   },
   {
    "at": "+",
-   "text": "That's what I've got for this page, please check it."
+   "text": "So you'd have to write the files and the agent yourself, it can't work from the page."
+  },
+  {
+   "at": "+",
+   "text": "So, umm, worth a look."
   }
- ],
- "page": "json-render"
+ ]
 }

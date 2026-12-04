@@ -19,6 +19,9 @@ import { PAGES_C } from './pages-c';
 export const SKIP_RECORDING: Record<string, string> = {
   'headless-interrupts': 'N/A: the page prints no code for Agent Spec ("Not available for agent-spec yet"), and Agent Spec has no interrupts.',
   subagents: 'N/A: the page prints no code for Agent Spec ("Not available for agent-spec yet").',
+  // AUTORECORDER §2b shape D (owner 2026-12-03): banner and no code, no clip; the row keeps ❌ with a Note.
+  'state-streaming': '❌ shape D: the page only shows "Not available for agent-spec yet", no code.',
+  'agent-readonly': '❌ shape D: the page only shows "Not available for agent-spec yet", no code.',
 };
 
 export const PAGES = definePages([

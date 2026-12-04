@@ -9,6 +9,7 @@ const QUICKSTART_AGENT = { filePath: 'backend/page_quickstart/main.py', startLin
 export const PAGES_B = [
   {
     id: 'tool-based', name: 'Generative UI - Components as Tools', videoName: 'ComponentsAsTools',
+    shape: 'doc' as const, // AUTORECORDER §2b shape A (owner 2026-12-03): doc + evidence only, no IDE, no demo
     docPath: 'generative-ui/tool-based', route: 'gen-ui-tool-based',
     ideFile: 'frontend/app/gen-ui-tool-based/page.tsx', startLine: 1, endLine: 40,
     extraTabs: [{ filePath: 'frontend/app/gen-ui-tool-based/bar-chart.tsx', startLine: 1, endLine: 27 }, QUICKSTART_AGENT],
@@ -28,6 +29,7 @@ export const PAGES_B = [
   },
   {
     id: 'state-rendering', name: 'Generative UI - State Rendering', videoName: 'StateRendering',
+    shape: 'doc' as const, // AUTORECORDER §2b shape A (owner 2026-12-03): doc + evidence only, no IDE, no demo
     docPath: 'generative-ui/state-rendering', route: 'state-rendering',
     ideFile: 'frontend/app/state-rendering/page.tsx', startLine: 1, endLine: 36,
     extraTabs: [QUICKSTART_AGENT],
@@ -120,6 +122,7 @@ export const PAGES_B = [
   },
   {
     id: 'a2ui-dynamic', name: 'Generative UI - A2UI Dynamic Schema', videoName: 'A2UIDynamicSchema',
+    shape: 'doc' as const, // AUTORECORDER §2b shape A (owner 2026-12-03): doc + evidence only, no IDE, no demo
     docPath: 'generative-ui/a2ui/dynamic-schema', route: 'declarative-gen-ui',
     ideFile: 'frontend/app/declarative-gen-ui/page.tsx', startLine: 1, endLine: 26,
     extraTabs: [
@@ -132,6 +135,7 @@ export const PAGES_B = [
   },
   {
     id: 'a2ui-fixed', name: 'Generative UI - A2UI Fixed Schema', videoName: 'A2UIFixedSchema',
+    shape: 'doc' as const, // AUTORECORDER §2b shape A (owner 2026-12-03): doc + evidence only, no IDE, no demo
     docPath: 'generative-ui/a2ui/fixed-schema', route: 'a2ui-fixed-schema',
     ideFile: 'frontend/app/a2ui-fixed-schema/page.tsx', startLine: 1, endLine: 26,
     extraTabs: [{ filePath: 'frontend/app/api/copilotkit-a2ui-fixed-schema/route.ts', startLine: 1, endLine: 23 }, QUICKSTART_AGENT],
@@ -140,6 +144,7 @@ export const PAGES_B = [
   },
   {
     id: 'json-render', name: 'Generative UI - JSON Render', videoName: 'JsonRender',
+    shape: 'doc' as const, // AUTORECORDER §2b shape A (owner 2026-12-03): doc + evidence only, no IDE, no demo
     docPath: 'generative-ui/json-render', route: 'declarative-json-render',
     ideFile: 'frontend/app/declarative-json-render/chat.tsx', startLine: 1, endLine: 22,
     extraTabs: [{ filePath: 'frontend/app/declarative-json-render/json-render-renderer.tsx', startLine: 1, endLine: 31 }, QUICKSTART_AGENT],
@@ -164,6 +169,7 @@ export const PAGES_B = [
   },
   {
     id: 'open-generative-ui', name: 'Generative UI - Open Generative UI', videoName: 'OpenGenerativeUI',
+    shape: 'doc' as const, // AUTORECORDER §2b shape A (owner 2026-12-03): doc + evidence only, no IDE, no demo
     docPath: 'generative-ui/open-generative-ui', route: 'open-gen-ui',
     ideFile: 'frontend/app/api/copilotkit-ogui/route.ts', startLine: 1, endLine: 30,
     extraTabs: [{ filePath: 'frontend/app/open-gen-ui/page.tsx', startLine: 1, endLine: 30 }, QUICKSTART_AGENT],

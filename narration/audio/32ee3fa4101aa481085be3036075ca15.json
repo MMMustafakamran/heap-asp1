@@ -1,0 +1,9 @@
+{
+ "text": "And it says your agent owns the tool, but there's no Agent Spec agent anywhere on the page.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.991,
+ "file": "32ee3fa4101aa481085be3036075ca15.mp3",
+ "clip": "AGENTSPEC-react-33-A2UIFixedSchema",
+ "at": "evidence#4"
+}

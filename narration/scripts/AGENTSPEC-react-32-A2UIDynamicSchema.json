@@ -1,42 +1,34 @@
 {
  "clip": "AGENTSPEC-react-32-A2UIDynamicSchema",
+ "page": "a2ui-dynamic",
  "segments": [
   {
    "at": "doc",
-   "text": "This is the dynamic schema A2UI page, Agent Spec on React, and I'm reporting a problem."
+   "text": "So I'm on the Dynamic Schema A2UI page for Agent Spec on React, and there's a problem here."
   },
   {
-   "at": "ide",
-   "text": "So here's the app, with what the page does show."
+   "at": "evidence",
+   "text": "It opens with the banner saying the code isn't there for Agent Spec yet."
   },
   {
-   "at": "added",
-   "text": "These I had to add, umm, the definitions and renderers steps are empty."
+   "at": "evidence#2",
+   "text": "The definitions step, umm, no code under it."
   },
   {
-   "at": "added#2",
-   "text": "And the catalog, also missing from the page."
+   "at": "evidence#3",
+   "text": "Same with the renderers, and the catalog right after."
   },
   {
-   "at": "demo",
-   "text": "Ok, demo time."
-  },
-  {
-   "at": "action",
-   "text": "Asking for my sales dashboard for this quarter."
-  },
-  {
-   "at": "sent",
-   "text": "Alright, sent off."
-  },
-  {
-   "at": "result",
-   "text": "So no dashboard renders, just some text."
+   "at": "evidence#4",
+   "text": "And the provider step is empty too."
   },
   {
    "at": "+",
-   "text": "So, uh, that needs fixing."
+   "text": "So all four pieces of the frontend are missing, there's no way to build this from the page."
+  },
+  {
+   "at": "+",
+   "text": "That's the one, could you take a look?"
   }
- ],
- "page": "a2ui-dynamic"
+ ]
 }

@@ -86,6 +86,7 @@ export const PAGES_A = [
   },
   {
     id: 'reasoning', name: 'Generative UI - Reasoning (default)', videoName: 'Reasoning',
+    shape: 'doc' as const, // AUTORECORDER §2b shape A (owner 2026-12-03): doc + evidence only, no IDE, no demo
     docPath: 'generative-ui/reasoning', route: 'reasoning-default',
     ideFile: 'frontend/app/reasoning-default/page.tsx', startLine: 1, endLine: 24,
     extraTabs: [QUICKSTART_TAB],

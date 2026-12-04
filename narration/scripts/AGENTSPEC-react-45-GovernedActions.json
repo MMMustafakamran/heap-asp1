@@ -1,38 +1,26 @@
 {
  "clip": "AGENTSPEC-react-45-GovernedActions",
+ "page": "governed-actions",
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, governed action approval, Agent Spec on React, and I'm reporting a problem."
+   "text": "So this is the Governed Action Approval page, Agent Spec on React, and I'm reporting an issue."
   },
   {
-   "at": "ide",
-   "text": "This is my project, the approval UI is from the page."
+   "at": "evidence",
+   "text": "The only backend code here is a LangGraph Python agent, umm, not Agent Spec."
   },
   {
-   "at": "added",
-   "text": "This part I had to add myself."
-  },
-  {
-   "at": "demo",
-   "text": "Alright, let's see it in action."
-  },
-  {
-   "at": "action",
-   "text": "Asking it to send an email."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, it's on it."
-  },
-  {
-   "at": "result",
-   "text": "And there's no approval card, umm, nothing to approve."
+   "at": "evidence#2",
+   "text": "And for other frameworks it points to the pausing page, which has no Agent Spec code either."
   },
   {
    "at": "+",
-   "text": "So yeah, could you look into it?"
+   "text": "So the whole Agent Spec agent for the approval is missing."
+  },
+  {
+   "at": "+",
+   "text": "Anyway, that needs a fix, thanks."
   }
- ],
- "page": "governed-actions"
+ ]
 }

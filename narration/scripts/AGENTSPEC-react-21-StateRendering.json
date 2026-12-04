@@ -1,38 +1,30 @@
 {
  "clip": "AGENTSPEC-react-21-StateRendering",
+ "page": "state-rendering",
  "segments": [
   {
    "at": "doc",
-   "text": "So this is the state rendering page, Agent Spec on React, and it's not working."
+   "text": "Alright, this is the State Rendering page, Agent Spec on React, and it's not working right."
   },
   {
-   "at": "ide",
-   "text": "Here's the app, the bits the page shows are in here."
+   "at": "evidence",
+   "text": "The banner up top says the code isn't available for Agent Spec."
   },
   {
-   "at": "added",
-   "text": "This subscribe part I added, umm, the step has no code."
+   "at": "evidence#2",
+   "text": "Then it says Agent Spec has no shared state sync at all, umm, which is what this page is about."
   },
   {
-   "at": "demo",
-   "text": "Let's spin it up."
-  },
-  {
-   "at": "action",
-   "text": "Asking it to write a short poem."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, it's on it."
-  },
-  {
-   "at": "result",
-   "text": "And the state panel just stays empty, nothing comes through."
+   "at": "evidence#3",
+   "text": "And the subscribe step is empty, there's just nothing under it."
   },
   {
    "at": "+",
-   "text": "Anyway, this one needs a look too."
+   "text": "No backend either, so there's basically nothing here to build the feature from."
+  },
+  {
+   "at": "+",
+   "text": "Worth a look when you get a chance."
   }
- ],
- "page": "state-rendering"
+ ]
 }

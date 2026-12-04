@@ -1,42 +1,30 @@
 {
  "clip": "AGENTSPEC-react-43-UseInterrupt",
+ "page": "use-interrupt",
  "segments": [
   {
    "at": "doc",
-   "text": "So this is pausing the agent for input, Agent Spec on React, and it doesn't work."
+   "text": "Alright, this is the Pausing the Agent for Input page, Agent Spec on React, and it's got a problem."
   },
   {
-   "at": "ide",
-   "text": "Here's my app, the approval component is straight from the page."
+   "at": "evidence",
+   "text": "The banner says, uh, the code isn't there for Agent Spec yet."
   },
   {
-   "at": "added",
-   "text": "This mounting part I added, umm, the page doesn't show it."
+   "at": "evidence#2",
+   "text": "It says the pause depends on your agent framework, but nothing for Agent Spec."
   },
   {
-   "at": "added#2",
-   "text": "And this bit as well."
-  },
-  {
-   "at": "demo",
-   "text": "Ok so, let's test it."
-  },
-  {
-   "at": "action",
-   "text": "Asking it to pay Bob fifty dollars, with my approval first."
-  },
-  {
-   "at": "sent",
-   "text": "Let's see what comes back."
-  },
-  {
-   "at": "result",
-   "text": "And no approval card ever comes up, it just replies."
+   "at": "evidence#3",
+   "text": "And this needs the agent to send an interrupt, which Agent Spec agents don't do."
   },
   {
    "at": "+",
-   "text": "So, that's one more to check, thanks."
+   "text": "So it's only frontend bits, with no agent that ever pauses, it can't work as written."
+  },
+  {
+   "at": "+",
+   "text": "So yeah, please have a look."
   }
- ],
- "page": "use-interrupt"
+ ]
 }

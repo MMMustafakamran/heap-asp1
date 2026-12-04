@@ -1,38 +1,30 @@
 {
  "clip": "AGENTSPEC-react-13-Reasoning",
+ "page": "reasoning",
  "segments": [
   {
    "at": "doc",
-   "text": "So this is the Reasoning page, Agent Spec on React, and I'm reporting a problem with it."
+   "text": "So this is the Reasoning page, Agent Spec on React, and there's a problem with it."
   },
   {
-   "at": "ide",
-   "text": "This is the app, the code's what the page gives plus the default sample."
+   "at": "evidence",
+   "text": "Right at the top it says the code isn't available for Agent Spec yet."
   },
   {
-   "at": "added",
-   "text": "And this file I had to take from the other page, umm, it's empty here."
+   "at": "evidence#2",
+   "text": "The default sample down here, umm, same banner, nothing in it."
   },
   {
-   "at": "demo",
-   "text": "Alright, let's fire it up."
-  },
-  {
-   "at": "action",
-   "text": "Asking it something it has to reason through."
-  },
-  {
-   "at": "sent",
-   "text": "Waiting on the reply."
-  },
-  {
-   "at": "result",
-   "text": "And it just answers, the thinking card never shows up."
+   "at": "evidence#3",
+   "text": "And the reasoning block it tells you to swap in, its files are just empty tabs."
   },
   {
    "at": "+",
-   "text": "Anyway, that's what I found, please take a look."
+   "text": "So there's no code here a reader could actually run for the thinking card."
+  },
+  {
+   "at": "+",
+   "text": "Could you have a look at this one?"
   }
- ],
- "page": "reasoning"
+ ]
 }

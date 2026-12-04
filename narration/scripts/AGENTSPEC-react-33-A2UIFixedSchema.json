@@ -1,34 +1,34 @@
 {
  "clip": "AGENTSPEC-react-33-A2UIFixedSchema",
+ "page": "a2ui-fixed",
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, fixed schema A2UI for Agent Spec on React, there's a problem here."
+   "text": "Ok so this is the Fixed Schema A2UI page, Agent Spec on React, reporting a problem on it."
   },
   {
-   "at": "ide",
-   "text": "This is my project, the provider and runtime bits are from the page."
+   "at": "evidence",
+   "text": "The banner says, uh, there's no Agent Spec code for this one yet."
   },
   {
-   "at": "demo",
-   "text": "Let's see what happens."
+   "at": "evidence#2",
+   "text": "The renderers step has no code at all."
   },
   {
-   "at": "action",
-   "text": "Asking for a flight from SFO to JFK."
+   "at": "evidence#3",
+   "text": "Same for wiring the catalog, empty."
   },
   {
-   "at": "sent",
-   "text": "Ok, hang on."
-  },
-  {
-   "at": "result",
-   "text": "And there's no flight card, umm, only a text answer."
+   "at": "evidence#4",
+   "text": "And it says your agent owns the tool, but there's no Agent Spec agent anywhere on the page."
   },
   {
    "at": "+",
-   "text": "Could you look into this one?"
+   "text": "So the renderers, the catalog and the agent are all missing, the flight card can't work as written."
+  },
+  {
+   "at": "+",
+   "text": "Anyway, that's what I found, please have a look."
   }
- ],
- "page": "a2ui-fixed"
+ ]
 }

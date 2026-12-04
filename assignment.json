@@ -500,6 +500,20 @@
    ],
    "finding": {
     "level": 2,
+    "evidence": [
+     {
+      "text": "The code on this page comes from the showcase's reasoning-custom demo, and agent-spec doesn't have it yet.",
+      "caption": "Banner: no Agent Spec code (FINDINGS.md #6)"
+     },
+     {
+      "text": "This sample comes from the showcase's reasoning-default demo, and agent-spec doesn't have it yet.",
+      "caption": "Default sample empty (FINDINGS.md #6)"
+     },
+     {
+      "text": "Replace ReasoningBlock with your own component.",
+      "caption": "page.tsx / reasoning-block.tsx tabs empty (FINDINGS.md #6)"
+     }
+    ],
     "note": [
      "page says reasoning shows up in the default thinking card",
      "asked something to reason about",
@@ -706,6 +720,20 @@
    ],
    "finding": {
     "level": 2,
+    "evidence": [
+     {
+      "text": "The code on this page comes from the showcase's gen-ui-tool-based demo, and agent-spec doesn't have it yet.",
+      "caption": "Banner: no Agent Spec code (FINDINGS.md #4)"
+     },
+     {
+      "text": "The built-in agent needs no backend step.",
+      "caption": "Only the built-in agent is covered, no Agent Spec agent (FINDINGS.md #4)"
+     },
+     {
+      "text": "Pass the schema and your component to useComponent:",
+      "caption": "The useComponent step is empty (FINDINGS.md #4)"
+     }
+    ],
     "note": [
      "page says the agent calls the component tool and the chart renders",
      "asked for a bar chart of quarterly sales",
@@ -779,9 +807,31 @@
    "notes": [
     "Issue: incomplete code (subscribe step empty, no backend); the panel stays empty, Agent Spec has no shared state."
    ],
-   "links": [],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-react-21-StateRendering",
+     "loom": null,
+     "narration": "narration/scripts/AGENTSPEC-react-21-StateRendering.json",
+     "filmed": null
+    }
+   ],
    "finding": {
     "level": 2,
+    "evidence": [
+     {
+      "text": "The code on this page comes from the showcase's shared-state-streaming demo, and agent-spec doesn't have it yet.",
+      "caption": "Banner: no Agent Spec code (FINDINGS.md #8)"
+     },
+     {
+      "text": "It has no shared-state sync, so the useAgent state patterns on this page are not available for Agent Spec.",
+      "caption": "Agent Spec has no shared state (FINDINGS.md #8)"
+     },
+     {
+      "text": "Subscribe to the agent state. Each time the state changes, your component renders again with the latest value:",
+      "caption": "Subscribe step empty (FINDINGS.md #8)"
+     }
+    ],
     "note": [
      "page says the component renders the poem from agent state",
      "asked for a short poem",
@@ -1242,6 +1292,24 @@
    ],
    "finding": {
     "level": 2,
+    "evidence": [
+     {
+      "text": "The code on this page comes from the showcase's declarative-gen-ui demo, and agent-spec doesn't have it yet.",
+      "caption": "Banner: no Agent Spec code (FINDINGS.md #4)"
+     },
+     {
+      "text": "Each entry pairs a Zod prop schema with a description.",
+      "caption": "Definitions step empty (FINDINGS.md #4)"
+     },
+     {
+      "text": "Every key in myDefinitions must have a matching renderer.",
+      "caption": "Renderers step empty (FINDINGS.md #4)"
+     },
+     {
+      "text": "is all the frontend needs",
+      "caption": "Provider step empty (FINDINGS.md #4)"
+     }
+    ],
     "note": [
      "page says the agent renders a dashboard surface",
      "asked for it in the chat",
@@ -1283,6 +1351,24 @@
    ],
    "finding": {
     "level": 2,
+    "evidence": [
+     {
+      "text": "The code on this page comes from the showcase's a2ui-fixed-schema demo, and agent-spec doesn't have it yet.",
+      "caption": "Banner: no Agent Spec code (FINDINGS.md #22)"
+     },
+     {
+      "text": "TypeScript enforces that the renderer map's keys and prop shapes match the definitions exactly",
+      "caption": "Renderers step empty (FINDINGS.md #22)"
+     },
+     {
+      "text": "merges the custom renderers with CopilotKit's built-ins",
+      "caption": "Catalog step empty (FINDINGS.md #22)"
+     },
+     {
+      "text": "Your agent owns the tool in the fixed-schema approach.",
+      "caption": "No Agent Spec agent owns display_flight (FINDINGS.md #22)"
+     }
+    ],
     "note": [
      "page says the agent fills the fixed flight card",
      "asked for a flight from sfo to jfk",
@@ -1324,6 +1410,20 @@
    ],
    "finding": {
     "level": 2,
+    "evidence": [
+     {
+      "text": "The code on this page comes from the showcase's declarative-json-render demo, and agent-spec doesn't have it yet.",
+      "caption": "Banner: no Agent Spec code (FINDINGS.md #13)"
+     },
+     {
+      "text": "Copy catalog.ts and registry.tsx.",
+      "caption": "catalog.ts / registry.tsx never printed (FINDINGS.md #13)"
+     },
+     {
+      "text": "The agent emits a { root, elements } JSON object as the assistant message content.",
+      "caption": "Backend is only an example output, no agent (FINDINGS.md #13)"
+     }
+    ],
     "note": [
      "page says the agent emits a json spec and it renders as a dashboard",
      "asked for a dashboard",
@@ -1448,6 +1548,20 @@
    ],
    "finding": {
     "level": 2,
+    "evidence": [
+     {
+      "text": "The code on this page comes from the showcase's open-gen-ui demo, and agent-spec doesn't have it yet.",
+      "caption": "Banner: no Agent Spec code (FINDINGS.md #4)"
+     },
+     {
+      "text": "Set openGenerativeUI on your CopilotRuntime. List the agents that can generate UI:",
+      "caption": "Runtime sample empty (FINDINGS.md #4)"
+     },
+     {
+      "text": "Wrap your app in CopilotKit and render",
+      "caption": "Page sample empty (FINDINGS.md #4)"
+     }
+    ],
     "note": [
      "page says the agent generates a sandboxed ui",
      "asked for a greeting card",
@@ -1489,6 +1603,20 @@
    ],
    "finding": {
     "level": 2,
+    "evidence": [
+     {
+      "text": "The code on this page comes from the showcase's shared-state-read-write demo, and agent-spec doesn't have it yet.",
+      "caption": "Banner: no Agent Spec code (FINDINGS.md #8)"
+     },
+     {
+      "text": "It has no shared-state sync, so the useAgent state patterns on this page are not available for Agent Spec.",
+      "caption": "Agent Spec has no shared state (FINDINGS.md #8)"
+     },
+     {
+      "text": "Subscribe a component to the agent's state with useAgent.",
+      "caption": "Reading-state step has no code (FINDINGS.md #8)"
+     }
+    ],
     "note": [
      "page says the agent writes the shared state and the ui shows it",
      "told it my preferences",
@@ -1549,25 +1677,9 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Issue: missing code (no code for Agent Spec); the document never streams."
+    "Note: the page only shows \"Not available for agent-spec yet\", no code."
    ],
-   "links": [
-    {
-     "text": null,
-     "clip": "AGENTSPEC-react-40-StateStreaming",
-     "loom": "https://www.loom.com/share/3cf4241cdfd449fd9c712bbfe3c3bc42",
-     "narration": "narration/scripts/AGENTSPEC-react-40-StateStreaming.json",
-     "filmed": "2026-12-03"
-    }
-   ],
-   "finding": {
-    "level": 2,
-    "note": [
-     "page says the document streams in while the agent writes",
-     "asked for a short poem",
-     "document pane stays empty"
-    ]
-   }
+   "links": []
   },
   {
    "id": "agent-readonly",
@@ -1590,25 +1702,9 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Issue: missing code; the context never reaches the Agent Spec agent, it knows nothing about the user."
+    "Note: the page only shows \"Not available for agent-spec yet\", no code."
    ],
-   "links": [
-    {
-     "text": null,
-     "clip": "AGENTSPEC-react-41-AgentReadOnly",
-     "loom": "https://www.loom.com/share/724d7d7ad92448aea59a28a004e7080e",
-     "narration": "narration/scripts/AGENTSPEC-react-41-AgentReadOnly.json",
-     "filmed": "2026-12-03"
-    }
-   ],
-   "finding": {
-    "level": 2,
-    "note": [
-     "page says the agent sees the app context",
-     "asked what it knows about me",
-     "agent doesnt know anything"
-    ]
-   }
+   "links": []
   },
   {
    "id": "human-in-the-loop",
@@ -1676,6 +1772,20 @@
    ],
    "finding": {
     "level": 2,
+    "evidence": [
+     {
+      "text": "The code on this page comes from the showcase's gen-ui-interrupt demo, and agent-spec doesn't have it yet.",
+      "caption": "Banner: no Agent Spec code (FINDINGS.md #10)"
+     },
+     {
+      "text": "How the pause works depends on your agent framework.",
+      "caption": "No Agent Spec agent that pauses (FINDINGS.md #10)"
+     },
+     {
+      "text": "When the agent backend conforms to the AG-UI protocol, it signals an interrupt by emitting a RUN_FINISHED event",
+      "caption": "Agent Spec emits no interrupts (FINDINGS.md #10)"
+     }
+    ],
     "note": [
      "page says the run pauses and shows the approval card",
      "asked it to approve a payment",
@@ -1740,6 +1850,16 @@
    ],
    "finding": {
     "level": 2,
+    "evidence": [
+     {
+      "text": "In a LangGraph Python agent, the tool calls interrupt() with the action and checks the resume value:",
+      "caption": "Only LangGraph Python backend code (FINDINGS.md #14)"
+     },
+     {
+      "text": "For other agent frameworks, see Pausing the Agent for Input for how each one emits an interrupt.",
+      "caption": "That page has no Agent Spec code either (FINDINGS.md #14)"
+     }
+    ],
     "note": [
      "page says the approval card shows before the email sends",
      "asked it to send an email",

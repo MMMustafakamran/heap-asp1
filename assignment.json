@@ -493,9 +493,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-13-Reasoning",
-     "loom": "https://www.loom.com/share/47945740338f4d5f8cc90091b3466fbe",
+     "loom": "https://www.loom.com/share/6bfb1b61901b4c6d934e66ffc1206ac3",
      "narration": "narration/scripts/AGENTSPEC-react-13-Reasoning.json",
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-04"
     }
    ],
    "finding": {
@@ -713,9 +713,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-19-ComponentsAsTools",
-     "loom": "https://www.loom.com/share/b8f98b1e4ffe4e589e8d608e8bae057f",
+     "loom": "https://www.loom.com/share/f4aa791a50d14667bf4e96fa54d38fdf",
      "narration": "narration/scripts/AGENTSPEC-react-19-ComponentsAsTools.json",
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-04"
     }
    ],
    "finding": {
@@ -811,9 +811,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-21-StateRendering",
-     "loom": null,
+     "loom": "https://www.loom.com/share/8318714d704b452fbacd688fea957cc2",
      "narration": "narration/scripts/AGENTSPEC-react-21-StateRendering.json",
-     "filmed": null
+     "filmed": "2026-12-04"
     }
    ],
    "finding": {
@@ -1285,9 +1285,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-32-A2UIDynamicSchema",
-     "loom": "https://www.loom.com/share/02391ac0b61d4992937626bffdaf737b",
+     "loom": "https://www.loom.com/share/d5a3910a877749279a57e70f317cb682",
      "narration": "narration/scripts/AGENTSPEC-react-32-A2UIDynamicSchema.json",
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-04"
     }
    ],
    "finding": {
@@ -1344,9 +1344,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-33-A2UIFixedSchema",
-     "loom": "https://www.loom.com/share/6e73339d85a249e0998769ea21ad7707",
+     "loom": "https://www.loom.com/share/7e03889a05ab45c59b8303f8c9113b8f",
      "narration": "narration/scripts/AGENTSPEC-react-33-A2UIFixedSchema.json",
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-04"
     }
    ],
    "finding": {
@@ -1403,9 +1403,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-34-JsonRender",
-     "loom": "https://www.loom.com/share/9457bd5771ab4bbaaa86675599f0fcd6",
+     "loom": "https://www.loom.com/share/a133595b74cf4996bd9d91509e097b0a",
      "narration": "narration/scripts/AGENTSPEC-react-34-JsonRender.json",
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-04"
     }
    ],
    "finding": {
@@ -1541,9 +1541,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-37-OpenGenerativeUI",
-     "loom": "https://www.loom.com/share/0e0b00784a2a48888fbfc2523f9c5bfb",
+     "loom": "https://www.loom.com/share/fb70154e2936429da27680402196b0a7",
      "narration": "narration/scripts/AGENTSPEC-react-37-OpenGenerativeUI.json",
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-04"
     }
    ],
    "finding": {
@@ -1596,9 +1596,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-38-SharedState",
-     "loom": "https://www.loom.com/share/17406b2ea99e4ff290a4bd2492d3e83e",
+     "loom": "https://www.loom.com/share/0b73ac20535e4b9fa8af4c9c0524c40b",
      "narration": "narration/scripts/AGENTSPEC-react-38-SharedState.json",
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-04"
     }
    ],
    "finding": {
@@ -1765,9 +1765,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-43-UseInterrupt",
-     "loom": "https://www.loom.com/share/0bf26ace0d5a415cbaa66bb60d1c2885",
+     "loom": "https://www.loom.com/share/7be34dd06d294eae96eda016cf853e1e",
      "narration": "narration/scripts/AGENTSPEC-react-43-UseInterrupt.json",
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-04"
     }
    ],
    "finding": {
@@ -1843,9 +1843,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-45-GovernedActions",
-     "loom": "https://www.loom.com/share/3f420fd2f4674d78a33e972f5d6268c6",
+     "loom": "https://www.loom.com/share/65c48ffa4e5f43ebbda76d53c10468e1",
      "narration": "narration/scripts/AGENTSPEC-react-45-GovernedActions.json",
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-04"
     }
    ],
    "finding": {

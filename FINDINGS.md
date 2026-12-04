@@ -8,13 +8,8 @@ Adapter facts used below (`ag_ui_agentspec` 0.2.0): `AgentSpecAgent.run` hands t
 
 ### [Quickstart](https://docs.copilotkit.ai/agent-spec/quickstart)
 
-**Dev blockers**
-
-**#1 Start from scratch: the with-agent-spec starter pins old preview packages.**
-- **Doc:** "Use our starter repo template: https://github.com/CopilotKit/with-agent-spec." then `git clone ...`, `pnpm install`, `pnpm dev`.
-- **Result:** the starter's `package.json` pins `@copilotkit/*` `0.0.0-mme-ag-ui-0-0-46-20260227141603`, `@ag-ui/*` `^0.0.46`, `@a2ui/lit` `^0.8.1`, `next` `16.0.10` (last commit 2026-03-17). Updating to today's packages breaks the build: "Export A2UIViewer doesn't exist in target module" (QA team). Already reported by the QA team.
-
 **Minor notes**
+- #1 Start from scratch (the with-agent-spec starter): `git clone`, `pnpm install`, `pnpm dev` work as written on Linux/macOS (CI 47335931399: install finishes with an ERR_PNPM_IGNORED_BUILDS warning for @scarf/scarf and sharp, both servers start, the agent replies). On Windows `pnpm install` fails: the postinstall `./scripts/setup-agent.sh` is bash-only (`'.' is not recognized as an internal or external command`), and after working around it the page 500s (`Module not found: Can't resolve '@radix-ui/react-dismissable-layer'`). The starter pins old preview packages (`@copilotkit/*` `0.0.0-mme-ag-ui-0-0-46-20260227141603`, `@ag-ui/*` `^0.0.46`, `next` `16.0.10`), and the UI and agent read one `PORT` variable (harness adds `--port`).
 - #2 Prerequisites say "Python 3.10 to 3.13"; the LangGraph and WayFlow pages say "Python 3.10 to 3.14". The install step pins `@ag-ui/client@1.0.2` (current 1.0.5). The "Use an existing agent" path itself works as written (main.py in the cloned adapter, `uv run main.py`, checked 2026-12-02 on a spare port).
 
 ### [Frontend Tools](https://docs.copilotkit.ai/agent-spec/frontend-tools) · [Components as Tools](https://docs.copilotkit.ai/agent-spec/generative-ui/tool-based) · [A2UI](https://docs.copilotkit.ai/agent-spec/generative-ui/a2ui) · [Dynamic Schema A2UI](https://docs.copilotkit.ai/agent-spec/generative-ui/a2ui/dynamic-schema) · [Components and surfaces](https://docs.copilotkit.ai/agent-spec/generative-ui/components) (and its 8 sub-pages) · [MCP Apps](https://docs.copilotkit.ai/agent-spec/generative-ui/mcp-apps) · [Open Generative UI](https://docs.copilotkit.ai/agent-spec/generative-ui/open-generative-ui)

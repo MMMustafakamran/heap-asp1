@@ -161,7 +161,7 @@
    "child": false,
    "docPath": "quickstart",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "✅",
    "findings": [
     1
    ],
@@ -174,32 +174,17 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Issue: the with-agent-spec starter pins very old preview packages (@copilotkit/* 0.0.0-mme-ag-ui-0-0-46, @ag-ui/* 0.0.46); bumping them to today's versions breaks the build."
+    "Note: works as written on Linux/macOS; on Windows `pnpm install` fails because the starter's postinstall script is bash-only. The starter also pins old preview packages."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-react-02-QuickstartStarter",
-     "loom": "https://www.loom.com/share/e7529c582f264716a73b66495631aeab",
-     "narration": "narration/scripts/AGENTSPEC-react-02-QuickstartStarter.json",
+     "loom": "https://www.loom.com/share/474339f54226429d9de1fb1aeb3d8b84",
+     "narration": null,
      "filmed": "2026-12-04"
     }
-   ],
-   "finding": {
-    "level": 2,
-    "note": [
-     "quickstart says clone the with-agent-spec starter and run it",
-     "the starter pins old preview builds of copilotkit and ag ui, 0.0.0 mme and 0.0.46",
-     "updating them to the current versions breaks the build, a2uiviewer export doesnt exist"
-    ],
-    "evidence": [
-     {
-      "text": "Use our starter repo template: https://github.com/CopilotKit/with-agent-spec.",
-      "caption": "Starter pins old preview packages (FINDINGS.md #1)"
-     }
-    ],
-    "docOnly": true
-   }
+   ]
   },
   {
    "id": "prebuilt-chat",

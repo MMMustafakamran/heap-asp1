@@ -14,7 +14,7 @@
    "text": "Ok, let's run it."
   },
   {
-   "at": "result",
+   "at": "failure",
    "text": "And the page errors right away, umm, the render message component it uses was never defined."
   },
   {

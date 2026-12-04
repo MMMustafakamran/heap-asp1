@@ -39,13 +39,20 @@ export const PAGES = definePages([
     prompt: 'Can you tell me a joke?',
   },
   {
-    // Quickstart, "Start from scratch" path: the with-agent-spec starter (team ❌, level 2). It needs its own
-    // ports (3000 / 8000 in the starter), so the clip is the doc read with the faulty step highlighted.
+    // Quickstart, "Start from scratch" path: the with-agent-spec starter. AUTORECORDER §2b shape B: the doc,
+    // then a terminal running the doc's own starter commands verbatim (CI only: ci/write-env.sh and
+    // ci/quickstart-starter.sh prepare qa-scratch/quickstart-starter). `npx copilotkit@latest project select`
+    // is interactive and skipped (HARNESS: keys come from the job env, written to the starter's .env files off camera).
+    // Ports (QA-RULES §4): the starter's UI and agent share `PORT`; the agent's own override is `PORT` in
+    // agent/.env (starter README) + `AGENT_URL` for the UI; the UI has none, so the helper adds `--port` (HARNESS).
     id: 'quickstart-starter', name: 'Quickstart - Start from scratch', videoName: 'QuickstartStarter',
     docPath: 'quickstart', route: '',
     ideFile: 'backend/page_quickstart/main.py', startLine: 1, endLine: 38,
     prompt: '',
-    docOnly: true, docOnlyAction: true,
+    shape: 'doc-terminal' as const,
+    terminalCommand: 'git clone https://github.com/CopilotKit/with-agent-spec.git; cd with-agent-spec; pnpm install; pnpm dev',
+    terminalCwd: 'qa-scratch/quickstart-starter',
+    terminalTimeoutMs: 360_000,
   },
   ...PAGES_A,
   ...PAGES_B,

@@ -37,3 +37,5 @@ logs/
 __pycache__/
 *.pyc
 backend/agent.json
+# Quickstart starter scratch (CI: ci/quickstart-starter.sh)
+qa-scratch/

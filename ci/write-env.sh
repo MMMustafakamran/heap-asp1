@@ -15,3 +15,6 @@ fi
 printf 'OPENAI_TRANSCRIPTION_API_KEY=%s\n' "$OPENAI_API_KEY" > frontend/.env.local
 # The MCP Apps page's Intelligence snippet uses the /mcp URL; the runtime reads MCP_SERVER_URL.
 printf 'MCP_SERVER_URL=https://mcp.excalidraw.com/mcp\n' >> frontend/.env.local
+# HARNESS: Quickstart "Start from scratch" (shape doc-terminal): pnpm, the sibling ag-ui clone, and a
+# background helper for the starter's .env files, ports and the page visit (see ci/quickstart-starter.sh).
+bash ci/quickstart-starter.sh

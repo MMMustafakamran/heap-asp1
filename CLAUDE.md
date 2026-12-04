@@ -22,8 +22,9 @@ Docs QA harness for CopilotKit + Agent Spec (react): https://docs.copilotkit.ai/
 - GitHub: `MMMustafakamran/heap-asp1` (branch `main`).
 - Ports (never 3000 / 8000):
   - **3350**: frontend (Next.js; Copilot Runtime at /api/copilotkit)
+  - **3353**: CI: the Quickstart starter's UI (with-agent-spec, dev:ui --port, HARNESS)
   - **8351**: Agent Spec agent server (backend/), one AG-UI path per page agent
-  - **8352**: spare page agents server
+  - **8352**: spare page agents server; CI: the Quickstart starter's agent (with-agent-spec, PORT in agent/.env)
 - Keys: `OPENAI_API_KEY`, `CPK_INTELLIGENCE_API_KEY`. Names in `.env.example`; values in gitignored env files locally and GitHub secrets in CI. Never print or commit them.
 - Built 2026-12-02 without a local probe (owner): statuses anchored on the team testing doc, every page `probed: false` until its first CI run.
 - `npm run dev` never type-checks: TS errors are build-only findings.

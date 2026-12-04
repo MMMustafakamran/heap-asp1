@@ -291,7 +291,14 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [],
-   "links": []
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-react-06-ChatControls",
+     "loom": "https://www.loom.com/share/27c65a5d66eb47329697ce9295e6556b",
+     "filmed": "2026-12-04"
+    }
+   ]
   },
   {
    "id": "programmatic-control",

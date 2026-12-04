@@ -2,7 +2,7 @@
 
 > Pre-defined A2UI schema with dynamic data. The fastest approach, with no LLM schema generation needed.
 
-> **Not available for agent-spec yet.** The code on this page comes from the showcase's `a2ui-fixed-schema` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/generative-ui/a2ui/fixed-schema), [LangGraph (Python)](/langgraph-python/generative-ui/a2ui/fixed-schema), [LangGraph (TypeScript)](/langgraph-typescript/generative-ui/a2ui/fixed-schema).
+> **Not available for agent-spec yet.** The code on this page comes from the showcase's `a2ui-fixed-schema` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/generative-ui/a2ui/fixed-schema), [LangChain (Python)](/langgraph-python/generative-ui/a2ui/fixed-schema), [LangChain (JavaScript)](/langgraph-typescript/generative-ui/a2ui/fixed-schema).
 
 Use a fixed schema when your agent always shows the same kind of card,
 such as a flight or an order. You design the layout once (by hand, or

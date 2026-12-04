@@ -1837,7 +1837,7 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Issue: the backend code is a LangGraph Python agent; no Agent Spec agent, no approval card."
+    "Issue: the backend code is a LangChain Python agent; no Agent Spec agent, no approval card."
    ],
    "links": [
     {
@@ -1852,8 +1852,8 @@
     "level": 2,
     "evidence": [
      {
-      "text": "In a LangGraph Python agent, the tool calls interrupt() with the action and checks the resume value:",
-      "caption": "Only LangGraph Python backend code (FINDINGS.md #14)"
+      "text": "In a LangChain Python agent, the tool calls interrupt() with the action and checks the resume value:",
+      "caption": "Only LangChain Python backend code (FINDINGS.md #14)"
      },
      {
       "text": "For other agent frameworks, see Pausing the Agent for Input for how each one emits an interrupt.",

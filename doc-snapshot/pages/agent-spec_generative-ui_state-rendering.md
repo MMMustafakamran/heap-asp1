@@ -2,7 +2,7 @@
 
 > Render your agent's state with custom UI components in real-time.
 
-> **Not available for agent-spec yet.** The code on this page comes from the showcase's `shared-state-streaming` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/generative-ui/state-rendering), [LangGraph (Python)](/langgraph-python/generative-ui/state-rendering), [LangGraph (TypeScript)](/langgraph-typescript/generative-ui/state-rendering).
+> **Not available for agent-spec yet.** The code on this page comes from the showcase's `shared-state-streaming` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/generative-ui/state-rendering), [LangChain (Python)](/langgraph-python/generative-ui/state-rendering), [LangChain (JavaScript)](/langgraph-typescript/generative-ui/state-rendering).
 
 ## What is this? [#what-is-this]
 

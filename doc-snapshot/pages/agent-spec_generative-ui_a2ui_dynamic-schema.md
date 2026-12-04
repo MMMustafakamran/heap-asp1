@@ -2,7 +2,7 @@
 
 > LLM-generated A2UI. A secondary LLM creates both the schema and data from any prompt.
 
-> **Not available for agent-spec yet.** The code on this page comes from the showcase's `declarative-gen-ui` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/generative-ui/a2ui/dynamic-schema), [LangGraph (Python)](/langgraph-python/generative-ui/a2ui/dynamic-schema), [LangGraph (TypeScript)](/langgraph-typescript/generative-ui/a2ui/dynamic-schema).
+> **Not available for agent-spec yet.** The code on this page comes from the showcase's `declarative-gen-ui` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/generative-ui/a2ui/dynamic-schema), [LangChain (Python)](/langgraph-python/generative-ui/a2ui/dynamic-schema), [LangChain (JavaScript)](/langgraph-typescript/generative-ui/a2ui/dynamic-schema).
 
 Use a dynamic schema when you cannot know the UI shape ahead of time,
 for example a dashboard whose layout changes per question. Your agent
@@ -128,7 +128,7 @@ agent.use(new A2UIMiddleware({ injectA2UITool: false }));
 ### The A2UI agent tool [#the-a2ui-agent-tool]
 
 The `generate_a2ui` tool runs a secondary LLM (a subagent) that designs
-the surface, which is why you hand it a model. With LangGraph Python,
+the surface, which is why you hand it a model. With LangChain Python,
 build it with the AG-UI factory and add it to your agent's tools:
 
 ```python title="agent.py"

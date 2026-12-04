@@ -8,7 +8,7 @@
   },
   {
    "at": "evidence",
-   "text": "The only backend code here is a LangGraph Python agent, umm, not Agent Spec."
+   "text": "The only backend code here is a LangChain Python agent, umm, not Agent Spec."
   },
   {
    "at": "evidence#2",

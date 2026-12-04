@@ -2,7 +2,7 @@
 
 > Let your agent render rich React components directly in the chat by calling them as tools.
 
-> **Not available for agent-spec yet.** The code on this page comes from the showcase's `gen-ui-tool-based` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/generative-ui/tool-based), [LangGraph (Python)](/langgraph-python/generative-ui/tool-based), [LangGraph (TypeScript)](/langgraph-typescript/generative-ui/tool-based).
+> **Not available for agent-spec yet.** The code on this page comes from the showcase's `gen-ui-tool-based` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/generative-ui/tool-based), [LangChain (Python)](/langgraph-python/generative-ui/tool-based), [LangChain (JavaScript)](/langgraph-typescript/generative-ui/tool-based).
 
 ## What is this? [#what-is-this]
 

@@ -2,7 +2,7 @@
 
 > Surface the agent's thinking chain in the chat, with the default card or a fully custom one.
 
-> **Not available for agent-spec yet.** The code on this page comes from the showcase's `reasoning-custom` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/generative-ui/reasoning), [LangGraph (Python)](/langgraph-python/generative-ui/reasoning), [LangGraph (TypeScript)](/langgraph-typescript/generative-ui/reasoning).
+> **Not available for agent-spec yet.** The code on this page comes from the showcase's `reasoning-custom` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/generative-ui/reasoning), [LangChain (Python)](/langgraph-python/generative-ui/reasoning), [LangChain (JavaScript)](/langgraph-typescript/generative-ui/reasoning).
 
 ## What is this? [#what-is-this]
 

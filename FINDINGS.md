@@ -93,8 +93,8 @@ Adapter facts used below (`ag_ui_agentspec` 0.2.0): `AgentSpecAgent.run` hands t
 
 **Dev blockers**
 
-**#14 Only LangGraph Python backend code for the approval.**
-- **Doc:** "In a LangGraph Python agent, the tool calls interrupt() with the action and checks the resume value:" followed by a `langgraph.types.interrupt` agent. No Agent Spec agent or `ClientTool`.
+**#14 Only LangChain (LangGraph) Python backend code for the approval.**
+- **Doc:** "In a LangChain Python agent, the tool calls interrupt() with the action and checks the resume value:" (said "LangGraph" until the 2026-12-04 doc rename) followed by a `langgraph.types.interrupt` agent. No Agent Spec agent or `ClientTool`.
 - **Result (expected):** no approval card. Already reported by the QA team.
 
 ### [WebMCP](https://docs.copilotkit.ai/agent-spec/webmcp)

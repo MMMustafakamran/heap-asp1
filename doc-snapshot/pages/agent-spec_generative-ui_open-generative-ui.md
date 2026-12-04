@@ -2,7 +2,7 @@
 
 > Let agents generate fully interactive HTML/CSS/JS UIs that stream live into the chat.
 
-> **Not available for agent-spec yet.** The code on this page comes from the showcase's `open-gen-ui` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/generative-ui/open-generative-ui), [LangGraph (Python)](/langgraph-python/generative-ui/open-generative-ui), [LangGraph (TypeScript)](/langgraph-typescript/generative-ui/open-generative-ui).
+> **Not available for agent-spec yet.** The code on this page comes from the showcase's `open-gen-ui` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/generative-ui/open-generative-ui), [LangChain (Python)](/langgraph-python/generative-ui/open-generative-ui), [LangChain (JavaScript)](/langgraph-typescript/generative-ui/open-generative-ui).
 
 ## What is this? [#what-is-this]
 
@@ -44,7 +44,7 @@ sandboxed iframe.
   so nothing renders and no error appears.
 
   - The built-in agent passes frontend tools already.
-  - A LangGraph agent built with `create_agent` (Python) or `createAgent`
+  - A LangChain agent built with `create_agent` (Python) or `createAgent`
     (TypeScript) adds `CopilotKitMiddleware()` (Python, from `copilotkit`) or
     `copilotkitMiddleware` (TypeScript, from `@copilotkit/sdk-js/langgraph`)
     to its `middleware`.

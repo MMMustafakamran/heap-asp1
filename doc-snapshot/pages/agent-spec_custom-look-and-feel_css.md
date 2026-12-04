@@ -2,7 +2,7 @@
 
 > Theme CopilotKit components via CSS variables and class overrides.
 
-> **Not available for agent-spec yet.** The code on this page comes from the showcase's `chat-customization-css` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/custom-look-and-feel/css), [LangGraph (Python)](/langgraph-python/custom-look-and-feel/css), [LangGraph (TypeScript)](/langgraph-typescript/custom-look-and-feel/css).
+> **Not available for agent-spec yet.** The code on this page comes from the showcase's `chat-customization-css` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/custom-look-and-feel/css), [LangChain (Python)](/langgraph-python/custom-look-and-feel/css), [LangChain (JavaScript)](/langgraph-typescript/custom-look-and-feel/css).
 
 ## What is this? [#what-is-this]
 

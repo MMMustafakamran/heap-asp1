@@ -2,7 +2,7 @@
 
 > Build any UI (chat or not) on top of the CopilotKit primitives with zero UI opinions.
 
-> **Not available for agent-spec yet.** The code on this page comes from the showcase's `headless-complete` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/custom-look-and-feel/headless-ui), [LangGraph (Python)](/langgraph-python/custom-look-and-feel/headless-ui), [LangGraph (TypeScript)](/langgraph-typescript/custom-look-and-feel/headless-ui).
+> **Not available for agent-spec yet.** The code on this page comes from the showcase's `headless-complete` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/custom-look-and-feel/headless-ui), [LangChain (Python)](/langgraph-python/custom-look-and-feel/headless-ui), [LangChain (JavaScript)](/langgraph-typescript/custom-look-and-feel/headless-ui).
 
 ## What is this? [#what-is-this]
 

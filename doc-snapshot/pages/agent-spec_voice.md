@@ -2,7 +2,7 @@
 
 > Real-time speech-to-text in the chat composer. The user speaks, the runtime transcribes, the agent runs the resulting prompt.
 
-> **Not available for agent-spec yet.** The code on this page comes from the showcase's `voice` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/voice), [LangGraph (Python)](/langgraph-python/voice), [LangGraph (TypeScript)](/langgraph-typescript/voice).
+> **Not available for agent-spec yet.** The code on this page comes from the showcase's `voice` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/voice), [LangChain (Python)](/langgraph-python/voice), [LangChain (JavaScript)](/langgraph-typescript/voice).
 
 You have a working chat surface and you want users to be able to speak instead of type. By the end of this guide, the chat composer will sprout a mic button, recorded audio will be transcribed by the runtime, and the transcript will appear in the composer, ready to send.
 

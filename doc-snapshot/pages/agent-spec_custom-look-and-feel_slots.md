@@ -2,7 +2,7 @@
 
 > Customize any part of the chat UI by overriding individual sub-components via slots.
 
-> **Not available for agent-spec yet.** The code on this page comes from the showcase's `chat-slots` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/custom-look-and-feel/slots), [LangGraph (Python)](/langgraph-python/custom-look-and-feel/slots), [LangGraph (TypeScript)](/langgraph-typescript/custom-look-and-feel/slots).
+> **Not available for agent-spec yet.** The code on this page comes from the showcase's `chat-slots` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/custom-look-and-feel/slots), [LangChain (Python)](/langgraph-python/custom-look-and-feel/slots), [LangChain (JavaScript)](/langgraph-typescript/custom-look-and-feel/slots).
 
 ## What is this? [#what-is-this]
 

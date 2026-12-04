@@ -2,7 +2,7 @@
 
 > Publish UI values to the agent as a one-way read-only channel via useAgentContext.
 
-> **Not available for agent-spec yet.** The code on this page comes from the showcase's `readonly-state-agent-context` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/shared-state/agent-readonly), [LangGraph (Python)](/langgraph-python/shared-state/agent-readonly), [LangGraph (TypeScript)](/langgraph-typescript/shared-state/agent-readonly).
+> **Not available for agent-spec yet.** The code on this page comes from the showcase's `readonly-state-agent-context` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/shared-state/agent-readonly), [LangChain (Python)](/langgraph-python/shared-state/agent-readonly), [LangChain (JavaScript)](/langgraph-typescript/shared-state/agent-readonly).
 
 <Callout type="info" title="See this in Inspector">
   Open Inspector on localhost. Go to **Inspect**, then **Context**.
@@ -46,7 +46,7 @@ runtime that is:
 - Refreshed whenever `value` changes (React re-renders).
 - Automatically removed when the component unmounts.
 - Sent to the agent with every run. The Built-in Agent adds each entry to
-  the system prompt. Python LangGraph agents need `CopilotKitMiddleware`
+  the system prompt. Python LangChain agents need `CopilotKitMiddleware`
   to add the entries, and ADK agents need an instruction provider.
   Microsoft Agent Framework, CrewAI Flows and Pydantic AI agents drop the
   entries silently unless you wire them. The setup above shows the code

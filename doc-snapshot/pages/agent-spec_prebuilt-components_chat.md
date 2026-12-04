@@ -2,7 +2,7 @@
 
 > Inline chat component you can place anywhere and size as needed.
 
-> **Not available for agent-spec yet.** The code on this page comes from the showcase's `agentic-chat` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/prebuilt-components/chat), [LangGraph (Python)](/langgraph-python/prebuilt-components/chat), [LangGraph (TypeScript)](/langgraph-typescript/prebuilt-components/chat).
+> **Not available for agent-spec yet.** The code on this page comes from the showcase's `agentic-chat` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/prebuilt-components/chat), [LangChain (Python)](/langgraph-python/prebuilt-components/chat), [LangChain (JavaScript)](/langgraph-typescript/prebuilt-components/chat).
 
 ## What is this? [#what-is-this]
 

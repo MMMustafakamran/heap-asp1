@@ -2,7 +2,7 @@
 
 > Pass user auth context from your frontend to the agent so it can scope tools, data, and decisions to the signed-in user.
 
-> **Not available for agent-spec yet.** The code on this page comes from the showcase's `auth` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/auth), [LangGraph (Python)](/langgraph-python/auth), [LangGraph (TypeScript)](/langgraph-typescript/auth).
+> **Not available for agent-spec yet.** The code on this page comes from the showcase's `auth` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/auth), [LangChain (Python)](/langgraph-python/auth), [LangChain (JavaScript)](/langgraph-typescript/auth).
 
 You have a chat surface or a hook driving an agent and you want every agent run to know *who* the request came from. By the end of this guide, your frontend will forward a token, and your backend will verify it before any agent code runs. If several users share one deployment, [Thread authorization](#thread-authorization) shows how to keep each user in their own threads.
 

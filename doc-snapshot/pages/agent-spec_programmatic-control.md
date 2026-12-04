@@ -2,7 +2,7 @@
 
 > Drive agent runs directly from code, with no chat UI required.
 
-> **Not available for agent-spec yet.** The code on this page comes from the showcase's `headless-complete` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/programmatic-control), [LangGraph (Python)](/langgraph-python/programmatic-control), [LangGraph (TypeScript)](/langgraph-typescript/programmatic-control).
+> **Not available for agent-spec yet.** The code on this page comes from the showcase's `headless-complete` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/programmatic-control), [LangChain (Python)](/langgraph-python/programmatic-control), [LangChain (JavaScript)](/langgraph-typescript/programmatic-control).
 
 ## What is this? [#what-is-this]
 

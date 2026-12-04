@@ -2,7 +2,7 @@
 
 > Allow your agent and users to collaborate on complex tasks.
 
-> **Not available for agent-spec yet.** The code on this page comes from the showcase's `hitl-in-chat` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/human-in-the-loop), [LangGraph (Python)](/langgraph-python/human-in-the-loop), [LangGraph (TypeScript)](/langgraph-typescript/human-in-the-loop).
+> **Not available for agent-spec yet.** The code on this page comes from the showcase's `hitl-in-chat` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/human-in-the-loop), [LangChain (Python)](/langgraph-python/human-in-the-loop), [LangChain (JavaScript)](/langgraph-typescript/human-in-the-loop).
 
 <Callout type="info" title="See this in Inspector">
   Open Inspector on localhost. Go to **Inspect**, then **Frontend Tools**.

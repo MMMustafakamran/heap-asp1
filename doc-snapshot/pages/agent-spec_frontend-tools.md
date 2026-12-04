@@ -2,7 +2,7 @@
 
 > Let your agent interact with and update your application's UI.
 
-> **Not available for agent-spec yet.** The code on this page comes from the showcase's `frontend-tools` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/frontend-tools), [LangGraph (Python)](/langgraph-python/frontend-tools), [LangGraph (TypeScript)](/langgraph-typescript/frontend-tools).
+> **Not available for agent-spec yet.** The code on this page comes from the showcase's `frontend-tools` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/frontend-tools), [LangChain (Python)](/langgraph-python/frontend-tools), [LangChain (JavaScript)](/langgraph-typescript/frontend-tools).
 
 <Callout type="info" title="See this in Inspector">
   Open Inspector on localhost. Go to **Inspect**, then **Frontend Tools**.

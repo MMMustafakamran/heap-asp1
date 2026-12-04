@@ -2,7 +2,7 @@
 
 > Drop-in collapsible sidebar chat that docks beside your main content.
 
-> **Not available for agent-spec yet.** The code on this page comes from the showcase's `prebuilt-sidebar` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/prebuilt-components/sidebar), [LangGraph (Python)](/langgraph-python/prebuilt-components/sidebar), [LangGraph (TypeScript)](/langgraph-typescript/prebuilt-components/sidebar).
+> **Not available for agent-spec yet.** The code on this page comes from the showcase's `prebuilt-sidebar` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/prebuilt-components/sidebar), [LangChain (Python)](/langgraph-python/prebuilt-components/sidebar), [LangChain (JavaScript)](/langgraph-typescript/prebuilt-components/sidebar).
 
 ## What is this? [#what-is-this]
 

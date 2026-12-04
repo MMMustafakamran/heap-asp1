@@ -2,7 +2,7 @@
 
 > Stream partial agent state updates to the UI while a tool call is still running.
 
-> **Not available for agent-spec yet.** The code on this page comes from the showcase's `shared-state-streaming` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/shared-state/streaming), [LangGraph (Python)](/langgraph-python/shared-state/streaming), [LangGraph (TypeScript)](/langgraph-typescript/shared-state/streaming).
+> **Not available for agent-spec yet.** The code on this page comes from the showcase's `shared-state-streaming` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/shared-state/streaming), [LangChain (Python)](/langgraph-python/shared-state/streaming), [LangChain (JavaScript)](/langgraph-typescript/shared-state/streaming).
 
 ## What is this? [#what-is-this]
 
@@ -30,8 +30,8 @@ real time. Common shapes:
 The backend pattern is always the same: map one streaming tool argument
 to one shared-state key. Each framework does this in its own way:
 
-- LangGraph Python: `StateStreamingMiddleware` with `StateItem(...)` entries.
-- LangGraph TypeScript: `copilotkitCustomizeConfig` with an
+- LangChain Python: `StateStreamingMiddleware` with `StateItem(...)` entries.
+- LangChain TypeScript: `copilotkitCustomizeConfig` with an
   `emitIntermediateState` mapping.
 - Direct SDK adapters: parse partial tool arguments in the streaming loop,
   and emit `STATE_SNAPSHOT` whenever the mapped value changes.

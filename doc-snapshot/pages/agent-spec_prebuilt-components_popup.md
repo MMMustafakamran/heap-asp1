@@ -2,7 +2,7 @@
 
 > Floating chat bubble that toggles open an overlay chat window.
 
-> **Not available for agent-spec yet.** The code on this page comes from the showcase's `prebuilt-popup` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/prebuilt-components/popup), [LangGraph (Python)](/langgraph-python/prebuilt-components/popup), [LangGraph (TypeScript)](/langgraph-typescript/prebuilt-components/popup).
+> **Not available for agent-spec yet.** The code on this page comes from the showcase's `prebuilt-popup` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/prebuilt-components/popup), [LangChain (Python)](/langgraph-python/prebuilt-components/popup), [LangChain (JavaScript)](/langgraph-typescript/prebuilt-components/popup).
 
 ## What is this? [#what-is-this]
 

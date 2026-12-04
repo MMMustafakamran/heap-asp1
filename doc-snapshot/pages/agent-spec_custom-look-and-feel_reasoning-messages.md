@@ -2,7 +2,7 @@
 
 > Customize how reasoning (thinking) tokens from models like `gpt-6-luna` are displayed.
 
-> **Not available for agent-spec yet.** The code on this page comes from the showcase's `reasoning-custom` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/custom-look-and-feel/reasoning-messages), [LangGraph (Python)](/langgraph-python/custom-look-and-feel/reasoning-messages), [LangGraph (TypeScript)](/langgraph-typescript/custom-look-and-feel/reasoning-messages).
+> **Not available for agent-spec yet.** The code on this page comes from the showcase's `reasoning-custom` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/custom-look-and-feel/reasoning-messages), [LangChain (Python)](/langgraph-python/custom-look-and-feel/reasoning-messages), [LangChain (JavaScript)](/langgraph-typescript/custom-look-and-feel/reasoning-messages).
 
 Some models (like `gpt-6-luna`) emit **reasoning tokens**: internal
 "thinking" traces that show the model's chain-of-thought before it produces a final

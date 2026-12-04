@@ -102,7 +102,7 @@ Adapter facts used below (`ag_ui_agentspec` 0.2.0): `AgentSpecAgent.run` hands t
 **Dev blockers**
 
 **#15 `searchOrders` is never defined.**
-- **Doc:** `const orders = await searchOrders(status);` with no definition or import on the page (harness stub). The tool also never reaches the agent (#4).
+- **Doc:** `const orders = await searchOrders(status);` with no definition or import on the page (harness stub). The tool also never reaches the agent (#4). The `DeleteOrder.tsx` snippet added on 2026-12-04 ("Keep one tool private") calls an undefined `deleteOrder` the same way (harness stub).
 - **Result (expected):** the agent never calls `searchOrders`. Already reported by the QA team ("Search Orders Missing").
 
 ### [Components and surfaces](https://docs.copilotkit.ai/agent-spec/generative-ui/components)

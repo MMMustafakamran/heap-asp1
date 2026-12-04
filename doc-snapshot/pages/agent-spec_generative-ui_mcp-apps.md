@@ -2,7 +2,7 @@
 
 > Render interactive UI components from MCP servers directly in your chat interface.
 
-> **Not available for agent-spec yet.** The code on this page comes from the showcase's `mcp-apps` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/generative-ui/mcp-apps), [LangGraph (Python)](/langgraph-python/generative-ui/mcp-apps), [LangGraph (TypeScript)](/langgraph-typescript/generative-ui/mcp-apps).
+> **Not available for agent-spec yet.** The code on this page comes from the showcase's `mcp-apps` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/generative-ui/mcp-apps), [LangChain (Python)](/langgraph-python/generative-ui/mcp-apps), [LangChain (JavaScript)](/langgraph-typescript/generative-ui/mcp-apps).
 
 ## What is this? [#what-is-this]
 

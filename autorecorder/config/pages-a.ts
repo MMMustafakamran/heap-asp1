@@ -86,6 +86,7 @@ export const PAGES_A = [
   },
   {
     id: 'reasoning', name: 'Generative UI - Reasoning (default)', videoName: 'Reasoning',
+    docViewDurationMs: 4000, // CI 47286035433: the closing voice line ran 0.8 s past the clip end; hold longer after the doc
     shape: 'doc' as const, // AUTORECORDER §2b shape A (owner 2026-12-03): doc + evidence only, no IDE, no demo
     docPath: 'generative-ui/reasoning', route: 'reasoning-default',
     ideFile: 'frontend/app/reasoning-default/page.tsx', startLine: 1, endLine: 24,
